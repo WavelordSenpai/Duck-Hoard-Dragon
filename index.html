@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>DUCK HOARD DRAGON — by Wavelord</title>
+  <meta name="description" content="Duck Hoard Dragon — Arcade dragon survival and duck-hoarding action game by Wavelord." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -25,13 +26,16 @@
           <div class="hud-stat"><span class="hud-label">HP</span><div class="hp-pips" id="hud-hp"></div></div>
         </div>
         <div class="hud-actions">
-          <button class="icon-btn hidden" id="pause-btn" title="Pause">⏸</button>
-          <button class="icon-btn" id="mute-btn" title="Mute / Unmute">🔊</button>
+          <button class="icon-btn hidden" id="pause-btn" title="Pause" type="button">⏸</button>
+          <button class="icon-btn" id="mute-btn" title="Mute / Unmute" type="button">🔊</button>
         </div>
       </div>
 
       <div id="boss-bar-wrap" class="hidden">
-        <div class="boss-bar-head"><span id="boss-phase-label">🐙 KRAKEN DJ</span><span id="boss-hp-text">100 / 100 HP</span></div>
+        <div class="boss-bar-head">
+          <span id="boss-phase-label">🐙 SHADOW KRAKEN</span>
+          <span id="boss-hp-text">100 / 100 HP</span>
+        </div>
         <div class="boss-bar-track"><div id="boss-hp-fill"></div></div>
       </div>
 
@@ -50,26 +54,39 @@
       <div id="joy-label">MOVE</div>
     </div>
 
+    <!-- DASH ACTION BUTTON (TOUCH + CLICK) -->
+    <button id="dash-btn" class="hidden" type="button" title="Dash (Shift / Space)">
+      <span class="dash-icon">🔥</span>
+      <span class="dash-text" id="dash-btn-text">DASH</span>
+    </button>
+
     <!-- HOME PAGE -->
     <div class="overlay" id="title-screen">
       <div class="panel">
-        <div class="wavelord-logo">⚡ WAVELORD // WAVE CRYSTAL UNIVERSE</div>
-        <h1 class="graffiti-title"><span class="word-duck">DUCK HOARD</span><span class="word-dragon">DRAGON</span></h1>
+        <div class="wavelord-logo">
+          <img src="logo.png" alt="Wavelord" class="brand-logo" onerror="this.style.display='none'" />
+          <span>⚡ WAVELORD</span>
+        </div>
+        <h1 class="graffiti-title">
+          <span class="word-duck">DUCK HOARD</span>
+          <span class="word-dragon">DRAGON</span>
+        </h1>
         <p class="subtitle">Gold is trash. Ducks are power.</p>
 
         <div class="diff-row">
-          <button class="diff-btn" data-diff="chill">CHILL (5 HP)</button>
-          <button class="diff-btn active" data-diff="normal">NORMAL (3 HP)</button>
-          <button class="diff-btn" data-diff="hard">HARD (1 HP)</button>
+          <button class="diff-btn" data-diff="chill" type="button">CHILL (5 HP)</button>
+          <button class="diff-btn active" data-diff="normal" type="button">NORMAL (3 HP)</button>
+          <button class="diff-btn" data-diff="hard" type="button">HARD (1 HP)</button>
         </div>
 
         <div class="home-menu-stack">
-          <button class="home-btn" id="home-play-btn">PLAY</button>
-          <button class="home-btn purple" id="home-stages-btn">STAGES</button>
-          <button class="home-btn dark" id="home-lore-btn">LORE BOOK</button>
-          <button class="home-btn dark" id="home-vault-btn">VAULT</button>
-          <button class="home-btn dark" id="home-settings-btn">SETTINGS</button>
+          <button class="home-btn" id="home-play-btn" type="button">PLAY</button>
+          <button class="home-btn purple" id="home-stages-btn" type="button">STAGES</button>
+          <button class="home-btn dark" id="home-lore-btn" type="button">LORE BOOK</button>
+          <button class="home-btn dark" id="home-vault-btn" type="button">VAULT</button>
+          <button class="home-btn dark" id="home-settings-btn" type="button">SETTINGS</button>
         </div>
+        <div class="controls-hint">Desktop: WASD / Arrows to Fly • Shift / Space to Dash</div>
       </div>
     </div>
 
@@ -78,7 +95,7 @@
       <div class="panel">
         <div class="screen-top-bar">
           <h2 class="screen-heading">STAGES</h2>
-          <button class="back-pill-btn" id="stages-back-btn">← BACK</button>
+          <button class="back-pill-btn" id="stages-back-btn" type="button">← BACK</button>
         </div>
         <div class="chapters-list" id="chapters-list"></div>
       </div>
@@ -89,11 +106,11 @@
       <div class="panel">
         <div class="screen-top-bar">
           <h2 class="screen-heading" id="chapter-screen-title">CHAPTER 1</h2>
-          <button class="back-pill-btn" id="chapter-back-btn">← STAGES</button>
+          <button class="back-pill-btn" id="chapter-back-btn" type="button">← STAGES</button>
         </div>
-        <p class="roast-line" id="chapter-screen-sub">The Farm Rebellion</p>
+        <p class="roast-line" id="chapter-screen-sub">The Sunken Farm</p>
         <div class="chapter-levels-grid" id="chapter-levels-grid"></div>
-        <button class="boss-stage-btn" id="chapter-boss-btn">👑 BOSS</button>
+        <button class="boss-stage-btn" id="chapter-boss-btn" type="button">👑 BOSS</button>
       </div>
     </div>
 
@@ -103,16 +120,16 @@
         <div class="screen-top-bar" style="margin-bottom:6px;">
           <h2 class="screen-heading">LORE BOOK</h2>
           <div style="display:flex; gap:6px;">
-            <button class="mini-btn" data-admin-only id="lore-add-btn">+ ADD LORE</button>
-            <button class="back-pill-btn" id="lore-back-btn">← BACK</button>
+            <button class="mini-btn" data-admin-only id="lore-add-btn" type="button">+ ADD LORE</button>
+            <button class="back-pill-btn" id="lore-back-btn" type="button">← BACK</button>
           </div>
         </div>
         <div class="lore-tabs">
-          <button class="tab-btn active" data-ltab="characters">Characters</button>
-          <button class="tab-btn" data-ltab="storybook">Storybook</button>
-          <button class="tab-btn" data-ltab="world">World Lore</button>
-          <button class="tab-btn" data-ltab="cards">Cards</button>
-          <button class="tab-btn" data-ltab="posters">Posters</button>
+          <button class="tab-btn active" data-ltab="characters" type="button">Characters</button>
+          <button class="tab-btn" data-ltab="storybook" type="button">Storybook</button>
+          <button class="tab-btn" data-ltab="world" type="button">World Lore</button>
+          <button class="tab-btn" data-ltab="cards" type="button">Cards</button>
+          <button class="tab-btn" data-ltab="posters" type="button">Posters</button>
         </div>
         <div id="lore-content"></div>
       </div>
@@ -123,7 +140,7 @@
       <div class="panel">
         <div class="screen-top-bar">
           <h2 class="screen-heading">SETTINGS</h2>
-          <button class="back-pill-btn" id="settings-back-btn">← BACK</button>
+          <button class="back-pill-btn" id="settings-back-btn" type="button">← BACK</button>
         </div>
         <div class="xp-box">
           <div class="xp-row"><span id="menu-player-lvl">PLAYER LVL 1</span><span id="menu-xp-text">0 / 1000 XP</span></div>
@@ -131,47 +148,47 @@
         </div>
         <div class="settings-box">
           <div class="setting-row">
-            <span>🕹️ Joystick Sensitivity</span>
+            <span>🕹️ Sensitivity (<span id="sens-value">40%</span>)</span>
             <div class="slider-wrap">
-              <span>SLOW</span>
+              <span>CHILL</span>
               <input type="range" id="sens-slider" min="15" max="100" value="40" />
               <span>FAST</span>
             </div>
           </div>
           <div class="setting-row">
             <span>🔊 Sound Effects</span>
-            <button class="back-pill-btn" id="settings-mute-btn">ON</button>
+            <button class="back-pill-btn" id="settings-mute-btn" type="button">ON</button>
           </div>
           <div class="setting-row">
             <span>🎁 Daily Reward (+50 🪙)</span>
-            <button class="street-btn daily" style="padding:6px 12px; font-size:0.78rem;" id="daily-btn">CLAIM</button>
+            <button class="street-btn daily" style="padding:6px 12px; font-size:0.78rem;" id="daily-btn" type="button">CLAIM</button>
           </div>
           <div class="setting-row" style="flex-direction:column; align-items:flex-start; gap:3px;">
-            <span style="color:var(--gold);">DUCK HOARD DRAGON v2.0</span>
-            <span style="font-size:0.74rem; color:#e9c7ff;">by Wavelord — Wave Crystal Universe</span>
+            <span style="color:var(--gold);">DUCK HOARD DRAGON v3.0</span>
+            <span style="font-size:0.74rem; color:#e9c7ff;">by Wavelord</span>
           </div>
           <div class="setting-row" data-admin-only style="border-color: var(--gold); flex-direction: column; align-items: stretch; gap: 6px;">
             <span style="color:var(--gold);">ADMIN PANEL</span>
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
-              <button class="mini-btn" id="admin-edit-lore-btn">Edit Lore</button>
-              <button class="mini-btn danger" id="admin-reset-lore-btn">Reset Lore to Default</button>
-              <button class="mini-btn" id="admin-lock-btn">Lock Admin</button>
+              <button class="mini-btn" id="admin-edit-lore-btn" type="button">Edit Lore</button>
+              <button class="mini-btn danger" id="admin-reset-lore-btn" type="button">Reset Lore to Default</button>
+              <button class="mini-btn" id="admin-lock-btn" type="button">Lock Admin</button>
             </div>
           </div>
         </div>
-        <button class="admin-link" id="open-admin-btn">Admin</button>
+        <button class="admin-link" id="open-admin-btn" type="button">Admin</button>
       </div>
     </div>
 
     <!-- STORY CUTSCENE -->
     <div class="overlay hidden" id="story-screen">
       <div class="story-cutscene-box">
-        <div class="story-saga">THE DUCK HEIST SAGA</div>
+        <div class="story-saga">THE DUCK HOARD SAGA</div>
         <h2 class="story-ch-title" id="story-ch-title">CHAPTER 1</h2>
         <div class="img-placeholder" style="margin-bottom:12px; height:96px;" id="story-cutscene-img"><span>IMAGE PLACEHOLDER</span></div>
         <p class="story-lore" id="story-lore-text"></p>
         <div class="story-boss-note" id="story-boss-note"></div>
-        <button class="street-btn" id="story-continue-btn">TAP TO CONTINUE (4s)</button>
+        <button class="street-btn" id="story-continue-btn" type="button">TAP TO CONTINUE (4s)</button>
       </div>
     </div>
 
@@ -183,9 +200,9 @@
           <span class="word-duck">COLLECTABLE</span><span class="word-dragon">UNLOCKED!</span>
         </h2>
         <div style="font-size: 3.2rem; margin: 8px 0;" id="col-popup-icon">🎧</div>
-        <div class="subtitle" style="color: var(--gold);" id="col-popup-name">Kraken's Headphones</div>
-        <p class="roast-line" id="col-popup-lore">"DJ of the Deep."</p>
-        <div class="btn-row"><button class="street-btn" id="col-popup-btn">COLLECT &amp; CONTINUE</button></div>
+        <div class="subtitle" style="color: var(--gold);" id="col-popup-name">Kraken Abyssal Relic</div>
+        <p class="roast-line" id="col-popup-lore">"Bass of the Deep."</p>
+        <div class="btn-row"><button class="street-btn" id="col-popup-btn" type="button">COLLECT &amp; CONTINUE</button></div>
       </div>
     </div>
 
@@ -193,8 +210,12 @@
     <div class="overlay hidden" id="pause-screen">
       <div class="panel">
         <div class="tag-badge">HEIST PAUSED</div>
-        <h2 class="graffiti-title" style="font-size: clamp(1.9rem, 7vw, 2.7rem);"><span class="word-duck">CHILL</span><span class="word-dragon">DRAKE</span></h2>
-        <div class="btn-row"><button class="street-btn" id="resume-btn">RESUME</button><button class="street-btn secondary" id="pause-menu-btn">MAIN MENU</button></div>
+        <h2 class="graffiti-title" style="font-size: clamp(1.9rem, 7vw, 2.7rem);"><span class="word-duck">CHILL</span><span class="word-dragon">DRAGON</span></h2>
+        <div class="btn-row">
+          <button class="street-btn" id="resume-btn" type="button">RESUME</button>
+          <button class="street-btn secondary" id="pause-restart-btn" type="button">RESTART</button>
+          <button class="street-btn secondary" id="pause-menu-btn" type="button">MAIN MENU</button>
+        </div>
       </div>
     </div>
 
@@ -205,16 +226,19 @@
         <div style="font-size: 1.8rem; color: var(--gold); margin: 4px 0; letter-spacing: 0.14em;" id="levelup-stars">★★★</div>
         <p class="subtitle" id="levelup-subtitle">Cleared!</p>
         <div class="bonus-badges" id="levelup-bonuses"></div>
-        <p class="roast-line" id="levelup-desc">+5 Wave Credits &amp; +100 XP!</p>
-        <div class="btn-row"><button class="street-btn" id="next-level-btn">NEXT LEVEL</button><button class="street-btn secondary" id="levelup-menu-btn">MAIN MENU</button></div>
+        <p class="roast-line" id="levelup-desc">+5 Dragon Credits &amp; +100 XP!</p>
+        <div class="btn-row">
+          <button class="street-btn" id="next-level-btn" type="button">NEXT LEVEL</button>
+          <button class="street-btn secondary" id="levelup-menu-btn" type="button">MAIN MENU</button>
+        </div>
       </div>
     </div>
 
     <div class="overlay hidden" id="gameover-screen">
       <div class="panel">
         <div class="tag-badge" style="background: var(--danger);">SYSTEM GOT YOU</div>
-        <h2 class="graffiti-title" style="font-size: clamp(1.85rem, 7vw, 2.6rem);"><span class="word-duck">BUSTED</span><span class="word-dragon">DRAKE!</span></h2>
-        <p class="roast-line" id="gameover-roast">Gold coins? Gross. Ducks forever.</p>
+        <h2 class="graffiti-title" style="font-size: clamp(1.85rem, 7vw, 2.6rem);"><span class="word-duck">BUSTED</span><span class="word-dragon">DRAGON!</span></h2>
+        <p class="roast-line" id="gameover-roast">Gold coins? Trash. Ducks forever.</p>
         <div class="stats-grid">
           <div class="stat-card"><div class="label">Score</div><div class="val" id="go-score">0</div></div>
           <div class="stat-card"><div class="label">Ducks</div><div class="val" id="go-ducks">0</div></div>
@@ -223,7 +247,11 @@
           <div class="stat-card"><div class="label">Credits Earned</div><div class="val" id="go-credits">+0</div></div>
           <div class="stat-card"><div class="label">Best Score</div><div class="val" id="go-best">0</div></div>
         </div>
-        <div class="btn-row"><button class="street-btn" id="restart-btn">RESTART</button><button class="street-btn secondary" id="hoard-btn">SPEND IN VAULT</button><button class="street-btn secondary" id="go-menu-btn">MENU</button></div>
+        <div class="btn-row">
+          <button class="street-btn" id="restart-btn" type="button">RESTART</button>
+          <button class="street-btn secondary" id="hoard-btn" type="button">SPEND IN VAULT</button>
+          <button class="street-btn secondary" id="go-menu-btn" type="button">MENU</button>
+        </div>
       </div>
     </div>
 
@@ -233,7 +261,11 @@
         <h2 class="graffiti-title" style="font-size: clamp(1.8rem, 7vw, 2.6rem);"><span class="word-duck">VICTORY!</span><span class="word-dragon">DUCK KING</span></h2>
         <p class="subtitle" style="color: var(--gold);" id="victory-headline">YOU BEAT THE BOSS!</p>
         <p class="roast-line" id="victory-sub">Bonus Rewards Earned!</p>
-        <div class="btn-row"><button class="street-btn" id="victory-next-btn">NEXT STAGE</button><button class="street-btn secondary" id="victory-vault-btn">SPEND IN VAULT</button><button class="street-btn secondary" id="victory-menu-btn">MAIN MENU</button></div>
+        <div class="btn-row">
+          <button class="street-btn" id="victory-next-btn" type="button">NEXT STAGE</button>
+          <button class="street-btn secondary" id="victory-vault-btn" type="button">SPEND IN VAULT</button>
+          <button class="street-btn secondary" id="victory-menu-btn" type="button">MAIN MENU</button>
+        </div>
       </div>
     </div>
 
@@ -242,7 +274,7 @@
       <div class="panel">
         <div class="screen-top-bar" style="margin-bottom:6px;">
           <h2 class="screen-heading">THE DUCK VAULT</h2>
-          <button class="back-pill-btn" id="back-btn">← BACK</button>
+          <button class="back-pill-btn" id="back-btn" type="button">← BACK</button>
         </div>
         <div style="display:flex; justify-content:center; gap:6px; flex-wrap:wrap; margin-top:4px;">
           <span class="rank-pill" id="hoard-rank">RANK: ALLEY QUACKER</span>
@@ -250,11 +282,11 @@
           <span class="rank-pill" style="border-color:var(--cyan); color:var(--cyan);" id="vault-credits">💎 0</span>
         </div>
         <div class="vault-tabs">
-          <button class="tab-btn active" data-tab="vault">Coins</button>
-          <button class="tab-btn" data-tab="premium">Premium</button>
-          <button class="tab-btn" data-tab="cards">Cards</button>
-          <button class="tab-btn" data-tab="achievements">Trophies</button>
-          <button class="tab-btn" data-tab="billing">Credits</button>
+          <button class="tab-btn active" data-tab="vault" type="button">Coins</button>
+          <button class="tab-btn" data-tab="premium" type="button">Premium</button>
+          <button class="tab-btn" data-tab="cards" type="button">Cards</button>
+          <button class="tab-btn" data-tab="achievements" type="button">Trophies</button>
+          <button class="tab-btn" data-tab="billing" type="button">Credits</button>
         </div>
         <canvas id="hoardCanvas"></canvas>
         <div class="vault-grid" id="vault-grid"></div>
@@ -268,8 +300,8 @@
         <input type="password" class="edit-field" id="admin-pin-input" placeholder="Enter Passcode" />
         <div id="admin-pin-msg" style="min-height:18px; font-size:0.78rem; font-weight:800; color:var(--danger); margin-bottom:6px;"></div>
         <div class="btn-row">
-          <button class="street-btn" id="admin-pin-submit">UNLOCK</button>
-          <button class="street-btn secondary" id="admin-pin-cancel">CANCEL</button>
+          <button class="street-btn" id="admin-pin-submit" type="button">UNLOCK</button>
+          <button class="street-btn secondary" id="admin-pin-cancel" type="button">CANCEL</button>
         </div>
       </div>
     </div>
@@ -280,8 +312,8 @@
         <h3 class="subtitle" style="color:var(--gold); text-align:center;" id="edit-modal-title">EDIT ENTRY</h3>
         <div id="edit-modal-fields"></div>
         <div class="btn-row">
-          <button class="street-btn" id="edit-save-btn">SAVE</button>
-          <button class="street-btn secondary" id="edit-cancel-btn">CANCEL</button>
+          <button class="street-btn" id="edit-save-btn" type="button">SAVE</button>
+          <button class="street-btn secondary" id="edit-cancel-btn" type="button">CANCEL</button>
         </div>
       </div>
     </div>
@@ -299,17 +331,17 @@
         <p style="font-size: 0.9rem; font-weight: 900; color: #fff; margin: 6px 0;" id="checkout-price">$0.99</p>
         <p class="sim-note" style="margin: 8px 0;">Simulated Purchase - Demo, No Real Money</p>
         <div class="btn-row">
-          <button class="street-btn daily" id="checkout-confirm">CONFIRM DEMO BUY</button>
-          <button class="street-btn secondary" id="checkout-cancel">CANCEL</button>
+          <button class="street-btn daily" id="checkout-confirm" type="button">CONFIRM DEMO BUY</button>
+          <button class="street-btn secondary" id="checkout-cancel" type="button">CANCEL</button>
         </div>
       </div>
     </div>
 
-    <div id="credits">Created by Wavelord - Wave Crystal Universe</div>
+    <div id="credits">Created by Wavelord</div>
   </div>
 
   <script src="lore.js"></script>
   <script src="admin.js"></script>
   <script src="game.js"></script>
 </body>
-          </html>
+</html>

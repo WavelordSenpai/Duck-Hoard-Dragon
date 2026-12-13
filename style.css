@@ -337,6 +337,54 @@ canvas#gameCanvas {
   pointer-events: none;
 }
 
+#dash-btn {
+  position: absolute;
+  right: max(22px, 5vw);
+  bottom: max(24px, 6dvh);
+  z-index: 16;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2.5px solid var(--gold);
+  background: radial-gradient(circle at 35% 30%, #ff7a18 0%, #c81e3a 70%, #580b1f 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: 0 0 18px rgba(255, 110, 24, 0.55), 3px 3px 0 #000;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.1s ease, opacity 0.15s ease;
+}
+
+#dash-btn:active {
+  transform: scale(0.92);
+}
+
+#dash-btn.cooldown {
+  opacity: 0.55;
+  border-color: #7e689e;
+  background: radial-gradient(circle at 35% 30%, #3b2a54 0%, #1c1229 85%);
+  box-shadow: 2px 2px 0 #000;
+}
+
+#dash-btn.hidden {
+  display: none;
+}
+
+.dash-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.dash-text {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
 /* OVERLAYS & PANELS */
 .overlay {
   position: absolute;
@@ -358,6 +406,8 @@ canvas#gameCanvas {
   width: min(94vw, 580px);
   max-height: calc(100dvh - 82px);
   overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
   background: var(--bg-panel);
   border: 2.5px solid var(--gold);
   border-radius: 16px;
@@ -386,6 +436,21 @@ canvas#gameCanvas {
   color: var(--gold);
   text-transform: uppercase;
   margin-bottom: 6px;
+}
+
+.brand-logo {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+.controls-hint {
+  margin-top: 10px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.04em;
 }
 
 .tag-badge {

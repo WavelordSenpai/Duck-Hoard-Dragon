@@ -1,21 +1,21 @@
 // FILE 4/5 - lore.js - DUCK HOARD DRAGON
 (() => {
-  window.LORE_STORAGE_KEY = 'wavelord_duckhoard_lore_v1';
+  window.LORE_STORAGE_KEY = 'wavelord_duckhoard_lore_v2';
 
   window.CHAPTER_META = {
-    1: { name: 'The Farm Rebellion', artEmoji: '🚜', artBg: 'linear-gradient(135deg, #451a03, #b45309)' },
-    2: { name: 'The Golden Kingdom', artEmoji: '👑', artBg: 'linear-gradient(135deg, #713f12, #eab308)' },
-    3: { name: 'The Shadow Sky', artEmoji: '🔥', artBg: 'linear-gradient(135deg, #2e064a, #7e22ce)' },
-    4: { name: 'The Crystal Void', artEmoji: '💎', artBg: 'linear-gradient(135deg, #1e0538, #c026d3)' },
-    5: { name: 'The Meme Swamp', artEmoji: '🐸', artBg: 'linear-gradient(135deg, #064e3b, #22c55e)' }
+    1: { name: 'The Sunken Farm', artEmoji: '🐙', artBg: 'linear-gradient(135deg, #1b0a33, #4c1d95)' },
+    2: { name: 'The Molten Forge', artEmoji: '🌋', artBg: 'linear-gradient(135deg, #450a0a, #ea580c)' },
+    3: { name: 'The Storm Sky', artEmoji: '⚡', artBg: 'linear-gradient(135deg, #1e1b4b, #7c3aed)' },
+    4: { name: 'The Crystal Rift', artEmoji: '💎', artBg: 'linear-gradient(135deg, #1e0538, #c026d3)' },
+    5: { name: 'The Chaos Swamp', artEmoji: '🐸', artBg: 'linear-gradient(135deg, #064e3b, #22c55e)' }
   };
 
   window.COLLECTABLES = {
-    kraken_headphones: { id: 'kraken_headphones', icon: '🎧', name: "Kraken's Headphones", lore: 'DJ of the Deep. He only plays bass.' },
-    golden_egg: { id: 'golden_egg', icon: '🥚', name: 'Golden Egg', lore: 'One egg = 1000 Coins. Queen was greedy.' },
-    phoenix_feather: { id: 'phoenix_feather', icon: '🪶', name: 'Phoenix Feather', lore: 'Burns forever. The curse is broken.' },
-    void_crown: { id: 'void_crown', icon: '👑', name: 'Void Crown', lore: 'Forged in dark crystal. Bow to the Duck King.' },
-    meme_shades: { id: 'meme_shades', icon: '🕶️', name: 'Meme Shades', lore: 'Deal with it. Frog King certified.' }
+    kraken_headphones: { id: 'kraken_headphones', icon: '🎧', name: 'Abyssal Sub-Core', lore: 'Shadow Kraken used stolen ducks as floating bass buoys.' },
+    golden_egg: { id: 'golden_egg', icon: '🌋', name: 'Molten Magma Heart', lore: 'Lava Golem forged armored vaults to melt every squeak.' },
+    phoenix_feather: { id: 'phoenix_feather', icon: '🪶', name: 'Storm-Forged Plume', lore: 'Crackles with eternal lightning and phoenix embers.' },
+    void_crown: { id: 'void_crown', icon: '💎', name: 'Prism Shatter Crown', lore: 'Crystal Golem tried to trap the hoard in refracted glass.' },
+    meme_shades: { id: 'meme_shades', icon: '🕶️', name: 'Chaos Swamp Shades', lore: 'Forged in pure swamp absurdity. Wavelord approved.' }
   };
 
   window.getDefaultLore = function () {
@@ -23,68 +23,68 @@
       characters: [
         {
           id: 'wavelord_dragon',
-          name: 'Wavelord Dragon',
+          name: 'Ignis, The Duck Hoard Dragon',
           img: 'CARD_IMAGE_URL',
-          bio: 'He hoards ducks. Not gold. Ducks. No one knows why.',
+          bio: 'Every dragon sleeps on cold, lifeless gold. Ignis burned his treasure room after realizing gold never squeaks back. One day he rescued a scarred rubber duck from a flooded tavern—its fearless squeak echoed louder than thunder. Now he hoards rubber ducks as living trophies of chaos and joy, scorching any tyrant who dares touch them.',
           quotes: [
-            'Gold is trash. Ducks are power.',
-            'Touch my rubber ducky and catch these wings.',
-            'Every vault needs at least 500 squeaky toys.'
+            'Gold is cold trash. Ducks have soul.',
+            'Touch one yellow squeaker and taste dragonfire.',
+            'My hoard echoes louder than your kingdom.'
           ]
         },
         {
           id: 'kraken_dj',
-          name: 'Kraken DJ',
+          name: 'Shadow Kraken',
           img: 'CARD_IMAGE_URL',
-          bio: 'Hired to DJ a farm party. Stayed to guard ducks. Plays bass too loud.',
+          bio: 'A deep-sea acoustic titan who crawled ashore when bass vibrations from the surface woke him up. Shadow Kraken steals ducks to line his sunken rave trench as sonar buoys, hating anyone who hoards more noise than his sub-bass tentacles.',
           quotes: [
-            'DROP THE BASS... AND THE DUCKS.',
-            'Eight tentacles, zero chill, max volume.',
-            'Farmer Zeke paid me in sardines and glowsticks.'
+            'DROP THE BASS... AND HAND OVER THE DUCKS.',
+            'Eight arms, zero mercy, deafening depths.',
+            'Your dragon fire cannot drown out the abyss.'
           ]
         },
         {
           id: 'goose_queen',
-          name: 'Golden Goose Queen',
+          name: 'Lava Golem',
           img: 'CARD_IMAGE_URL',
-          bio: 'Turned ducks into gold eggs because she thought gold ducks were prettier. She was wrong.',
+          bio: 'Born in the deepest magma vents of the Molten Forge, Lava Golem despises anything soft, bright, or cheerful. He raided the dragon’s border vaults to bury the rubber ducks beneath volcanic obsidian—only to discover they refused to melt.',
           quotes: [
-            'Everything looks better dipped in 24k gold!',
-            'Bow before the royal feathers, lizard.',
-            'Wait—why are you sneezing at my shiny treasure?!'
+            'EVERYTHING BURNS. WHY DO THESE YELLOW THINGS SQUEAK?!',
+            'Magma obeys silence. Bow to the Forge.',
+            'I will crush that red wyrm into ash.'
           ]
         },
         {
           id: 'shadow_phoenix',
-          name: 'Shadow Phoenix',
+          name: 'Storm Phoenix',
           img: 'CARD_IMAGE_URL',
-          bio: 'Burned the sky because someone stole his playlist.',
+          bio: 'An immortal tempest bird woven from thunderclouds and wildfire. Storm Phoenix believes only creatures of pure sky lightning deserve to rule the clouds, so he hijacked the dragon’s aerial duck routes to fuel his storm throne.',
           quotes: [
-            'Who deleted my fire mixtape?!',
-            'Scorch the clouds, keep the shadow ducks!',
-            'I am literally too heated to negotiate.'
+            'The sky belongs to lightning, not some lizard!',
+            'Catch a hurricane of burning feathers!',
+            'Every duck in the clouds feeds my storm.'
           ]
         },
         {
           id: 'void_king',
-          name: 'Void Dragon King',
+          name: 'Crystal Golem',
           img: 'CARD_IMAGE_URL',
-          bio: 'Rules the void. Lonely. Collects ducks for company.',
+          bio: 'An ancient sentinel of living amethyst and obsidian mirrors. Crystal Golem hoards ducks inside refracting prism cages because their absurd bright yellow chaos is the only thing that makes his cold stone heart glow.',
           quotes: [
-            'The void is quiet. Ducks make good roommates.',
-            'Why leave the rift when we have laser walls?',
-            'Wait, are you taking ALL my squeaky friends?!'
+            'Order demands containment. The ducks stay in the prisms.',
+            'A thousand lasers guard my silent sanctuary.',
+            'You cannot shatter perfection, dragon.'
           ]
         },
         {
           id: 'meme_king',
-          name: 'Meme King',
+          name: 'The Meme King',
           img: 'CARD_IMAGE_URL',
-          bio: 'King of all memes. Laughs at his own jokes. Everyone is forced to laugh too.',
+          bio: 'Warlord of the Chaos Swamp at the edge of the map. He steals rubber ducks purely to crown them in bizarre swamp shrines and drive trespassers insane with flying toilets and rainstorms of pizza.',
           quotes: [
-            'I AM THE MEME. THE MEME IS ME.',
-            'Laugh right now or catch this frog tongue!',
-            'Certified swamp royalty, no cap.'
+            'I AM THE CHAOS. THE CHAOS IS ME.',
+            'Try dodging a flying toilet while laughing!',
+            'Wavelord built the swamp, I just run the madness.'
           ]
         }
       ],
@@ -92,60 +92,60 @@
         {
           id: 'ch1',
           chapter: 1,
-          title: 'Chapter 1: The Farm Rebellion',
+          title: 'Chapter 1: The Sunken Farm',
           img: 'IMAGE_PLACEHOLDER',
-          text: "Farmer Zeke stole all the ducks and locked them in his vault. Wavelord's dragon took flight to steal them back, facing Kraken DJ at the farm gates."
+          text: 'Under Wavelord skies, the crimson dragon Ignis woke to an empty nest—his prized rubber ducks had been dragged to the coast by Shadow Kraken. Taking flight, Ignis dives through drones and firetowers to reclaim the first flock.'
         },
         {
           id: 'ch2',
           chapter: 2,
-          title: 'Chapter 2: The Golden Kingdom',
+          title: 'Chapter 2: The Molten Forge',
           img: 'IMAGE_PLACEHOLDER',
-          text: 'Ducks escaped to the Golden Kingdom, where the Golden Goose Queen captured them and turned them into gold eggs. Dragon must free them before they turn to gold forever.'
+          text: 'The trail leads into blistering volcanic spires where the Lava Golem locked thousands of ducks inside basalt vaults. Ignis must brave rising magma and ice-storm crosswinds before the hoard is sealed forever.'
         },
         {
           id: 'ch3',
           chapter: 3,
-          title: 'Chapter 3: The Shadow Sky',
+          title: 'Chapter 3: The Storm Sky',
           img: 'IMAGE_PLACEHOLDER',
-          text: 'Shadow Phoenix burned the sky and cursed the ducks into shadow ducks after losing his playlist. Dragon must break the curse and bring the ducks home to Wave Crystal Universe.'
+          text: 'High above the ash, Storm Phoenix tore open the atmosphere with hurricane winds and mirror illusions. Ignis must soar through lightning strikes to break the tempest blockade.'
         },
         {
           id: 'ch4',
           chapter: 4,
-          title: 'Chapter 4: The Crystal Void',
+          title: 'Chapter 4: The Crystal Rift',
           img: 'IMAGE_PLACEHOLDER',
-          text: 'Across crystal space, neon cities, oceans, and sky palaces, the lonely Void Dragon King hoarded ducks behind laser walls just to have roommates.'
+          text: 'Deep inside a fractured realm of neon cities, flooded trenches, and sky palaces, the towering Crystal Golem guards the rarest ducks behind sweeping laser walls.'
         },
         {
           id: 'ch5',
           chapter: 5,
-          title: 'Chapter 5: The Meme Swamp',
+          title: 'Chapter 5: The Chaos Swamp',
           img: 'IMAGE_PLACEHOLDER',
-          text: 'At the edge of the universe lies the Meme Swamp—filled with flying toilets, falling pizza, glitching skies, and the Meme King laughing at his own jokes.'
+          text: 'At the edge of the world lies the Chaos Swamp—warped by glitch storms, falling pizza, and flying toilets under the rule of The Meme King. One final flight decides who rules the Duck Hoard.'
         }
       ],
       worlds: [
-        { id: 'w1', name: 'The Farm', lore: 'Smells like hay, neon bass, and stolen bath toys. Farmer Zeke never stood a chance.' },
-        { id: 'w2', name: 'Golden Kingdom', lore: 'Pure 24k trash everywhere. Drake holds his breath so he does not sneeze.' },
-        { id: 'w3', name: 'Shadow Sky', lore: 'Lightning strikes, rising lava, and upside-down mirror controls. Watch your wings.' },
-        { id: 'w4', name: 'Crystal Void', lore: 'Moving laser walls and purple crystals spanning space, deep oceans, and sky palaces.' },
-        { id: 'w5', name: 'Meme Swamp', lore: 'Toxic swamp bubbles, flying toilets, pizza rain, and one frog king ruling the chaos.' }
+        { id: 'w1', name: 'The Sunken Farm', lore: 'Flooded coastal barns buzzing with security drones, arrow traps, and Shadow Kraken’s deep-bass shockwaves.' },
+        { id: 'w2', name: 'The Molten Forge', lore: 'Volcanic chimneys and frozen storm pockets where Lava Golem smelts stolen treasure into armor.' },
+        { id: 'w3', name: 'The Storm Sky', lore: 'Shattered cloud citadels lashed by vertical lightning bolts, tornados, and mind-bending mirror winds.' },
+        { id: 'w4', name: 'The Crystal Rift', lore: 'Prism canyons, neon skyline towers, abyssal seas, and golden sky palaces guarded by laser gates.' },
+        { id: 'w5', name: 'The Chaos Swamp', lore: 'A reality-warping bog where gravity glitches, pizza rains down, and Wavelord chaos reigns.' }
       ],
       cards: [
-        { id: 'wavelord_dragon', name: 'Wavelord Dragon', rarity: 'Legendary', hp: 180, power: 95, img: 'CARD_IMAGE_URL', quote: 'Gold is trash. Ducks are power.', unlockHint: 'Starter Card' },
-        { id: 'kraken_dj', name: 'Kraken DJ', rarity: 'Rare', hp: 100, power: 72, img: 'CARD_IMAGE_URL', quote: 'DROP THE BASS... AND THE DUCKS.', unlockHint: 'Beat Boss 1 to unlock' },
-        { id: 'goose_queen', name: 'Golden Goose Queen', rarity: 'Epic', hp: 150, power: 84, img: 'CARD_IMAGE_URL', quote: 'Shiny eggs are totally worth it.', unlockHint: 'Beat Boss 2 to unlock' },
-        { id: 'shadow_phoenix', name: 'Shadow Phoenix', rarity: 'Epic', hp: 200, power: 91, img: 'CARD_IMAGE_URL', quote: 'Who stole my fire playlist?!', unlockHint: 'Beat Boss 3 to unlock' },
-        { id: 'void_king', name: 'Void Dragon King', rarity: 'Legendary', hp: 250, power: 97, img: 'CARD_IMAGE_URL', quote: 'Ducks make the best void roommates.', unlockHint: 'Beat Boss 4 to unlock' },
-        { id: 'meme_king', name: 'Meme King', rarity: 'Legendary', hp: 300, power: 99, img: 'CARD_IMAGE_URL', quote: 'I AM THE MEME. THE MEME IS ME.', unlockHint: 'Beat Boss 5 to unlock' }
+        { id: 'wavelord_dragon', name: 'Ignis, Hoard Dragon', rarity: 'Legendary', hp: 180, power: 95, img: 'CARD_IMAGE_URL', quote: 'Gold is trash. Ducks are power.', unlockHint: 'Starter Card' },
+        { id: 'kraken_dj', name: 'Shadow Kraken', rarity: 'Rare', hp: 100, power: 72, img: 'CARD_IMAGE_URL', quote: 'DROP THE BASS... AND THE DUCKS.', unlockHint: 'Beat Boss 1 to unlock' },
+        { id: 'goose_queen', name: 'Lava Golem', rarity: 'Epic', hp: 150, power: 84, img: 'CARD_IMAGE_URL', quote: 'Magma obeys silence.', unlockHint: 'Beat Boss 2 to unlock' },
+        { id: 'shadow_phoenix', name: 'Storm Phoenix', rarity: 'Epic', hp: 200, power: 91, img: 'CARD_IMAGE_URL', quote: 'The sky burns with lightning!', unlockHint: 'Beat Boss 3 to unlock' },
+        { id: 'void_king', name: 'Crystal Golem', rarity: 'Legendary', hp: 250, power: 97, img: 'CARD_IMAGE_URL', quote: 'Contained in eternal prism.', unlockHint: 'Beat Boss 4 to unlock' },
+        { id: 'meme_king', name: 'The Meme King', rarity: 'Legendary', hp: 300, power: 99, img: 'CARD_IMAGE_URL', quote: 'I AM THE CHAOS. THE CHAOS IS ME.', unlockHint: 'Beat Boss 5 to unlock' }
       ],
       posters: [
-        { id: 'p1', ch: 1, title: 'Farm Rebellion Poster', tagline: 'DJ Tentacles vs One Angry Duck Dragon', chars: 'Wavelord Dragon, Kraken DJ, Farmer Zeke', img: 'CARD_IMAGE_URL' },
-        { id: 'p2', ch: 2, title: 'Golden Kingdom Poster', tagline: 'No Gold Allowed. Bath Toys Only.', chars: 'Wavelord Dragon, Golden Goose Queen', img: 'CARD_IMAGE_URL' },
-        { id: 'p3', ch: 3, title: 'Shadow Sky Poster', tagline: 'Beware the Stolen Mixtape Curse', chars: 'Wavelord Dragon, Shadow Phoenix', img: 'CARD_IMAGE_URL' },
-        { id: 'p4', ch: 4, title: 'Crystal Void Poster', tagline: 'Across Space, Ocean & Sky Palaces', chars: 'Wavelord Dragon, Void Dragon King', img: 'CARD_IMAGE_URL' },
-        { id: 'p5', ch: 5, title: 'Meme Swamp Poster', tagline: 'Flying Toilets. Pizza Rain. Pure Chaos.', chars: 'Wavelord Dragon, Meme King', img: 'CARD_IMAGE_URL' }
+        { id: 'p1', ch: 1, title: 'Sunken Farm Poster', tagline: 'Shadow Kraken vs The Crimson Dragon', chars: 'Ignis Dragon, Shadow Kraken', img: 'CARD_IMAGE_URL' },
+        { id: 'p2', ch: 2, title: 'Molten Forge Poster', tagline: 'No Gold Allowed. Squeakers Only.', chars: 'Ignis Dragon, Lava Golem', img: 'CARD_IMAGE_URL' },
+        { id: 'p3', ch: 3, title: 'Storm Sky Poster', tagline: 'Ruling the Hurricane & Fire', chars: 'Ignis Dragon, Storm Phoenix', img: 'CARD_IMAGE_URL' },
+        { id: 'p4', ch: 4, title: 'Crystal Rift Poster', tagline: 'Shatter the Prism Fortress', chars: 'Ignis Dragon, Crystal Golem', img: 'CARD_IMAGE_URL' },
+        { id: 'p5', ch: 5, title: 'Chaos Swamp Poster', tagline: 'Flying Toilets. Pizza Rain. Pure Chaos.', chars: 'Ignis Dragon, The Meme King', img: 'CARD_IMAGE_URL' }
       ]
     };
   };
@@ -193,7 +193,7 @@
       <div class="tcg-stats" style="font-size:0.86rem; margin:8px 0;"><span>HP: ${c.hp}</span><span>POWER: ${c.power}</span></div>
       <p style="font-size:0.8rem; color:#f3e8ff; text-align:left;">${charInfo ? charInfo.bio : c.quote}</p>
       <p style="font-size:0.74rem; color:var(--cyan); text-align:left;">${charInfo ? (charInfo.quotes || []).map((q) => `• "${q}"`).join('<br>') : ''}</p>
-      <button class="street-btn secondary" id="close-card-modal">CLOSE</button>`;
+      <button class="street-btn secondary" id="close-card-modal" type="button">CLOSE</button>`;
     modal.classList.remove('hidden');
     document.getElementById('close-card-modal').onclick = () => modal.classList.add('hidden');
   };
@@ -220,8 +220,8 @@
           <div class="lore-card-head">
             <span>🐉 ${ch.name}</span>
             <div style="display:flex;gap:4px;">
-              <button class="mini-btn" data-admin-only data-act="edit-lore" data-id="${ch.id}">Edit</button>
-              <button class="mini-btn danger" data-admin-only data-act="del-lore" data-id="${ch.id}">Del</button>
+              <button class="mini-btn" data-admin-only data-act="edit-lore" data-id="${ch.id}" type="button">Edit</button>
+              <button class="mini-btn danger" data-admin-only data-act="del-lore" data-id="${ch.id}" type="button">Del</button>
             </div>
           </div>
           ${window.renderImgPlaceholder(ch.img, 'ADD CHARACTER IMAGE HERE')}
@@ -244,14 +244,14 @@
         wrap.innerHTML = `
           <div class="lore-card-head">
             <span>📖 ${page.title}</span>
-            <button class="mini-btn" data-admin-only data-act="edit-lore" data-id="${page.id}">Edit</button>
+            <button class="mini-btn" data-admin-only data-act="edit-lore" data-id="${page.id}" type="button">Edit</button>
           </div>
           ${window.renderImgPlaceholder(page.img, 'IMAGE PLACEHOLDER')}
           <p style="font-size:0.86rem; line-height:1.5; color:#ffe97d; margin:4px 0;">${page.text}</p>
           <div class="btn-row">
-            <button class="mini-btn" id="sb-prev">← PREV PAGE</button>
+            <button class="mini-btn" id="sb-prev" type="button">← PREV PAGE</button>
             <span style="font-size:0.74rem; color:var(--muted); align-self:center;">Page ${idx + 1}/${pages.length}</span>
-            <button class="mini-btn" id="sb-next">NEXT PAGE →</button>
+            <button class="mini-btn" id="sb-next" type="button">NEXT PAGE →</button>
           </div>`;
         box.appendChild(wrap);
         document.getElementById('sb-prev').onclick = () => {
@@ -272,7 +272,7 @@
         card.innerHTML = `
           <div class="lore-card-head">
             <span>🌍 ${w.name}</span>
-            <button class="mini-btn" data-admin-only data-act="edit-lore" data-id="${w.id}">Edit</button>
+            <button class="mini-btn" data-admin-only data-act="edit-lore" data-id="${w.id}" type="button">Edit</button>
           </div>
           <div style="font-size:0.78rem; color:#e9d5ff;">${w.lore}</div>`;
         card.addEventListener('click', (e) => { if (!e.target.closest('button')) markLoreRead(w.id); });
@@ -293,8 +293,8 @@
             <div class="tcg-stats"><span>HP ${c.hp}</span><span>PWR ${c.power}</span></div>
             <div class="tcg-quote">"${c.quote}"</div>
             <div style="display:flex;gap:4px;" data-admin-only>
-              <button class="mini-btn" data-act="edit-card" data-id="${c.id}">Edit</button>
-              <button class="mini-btn danger" data-act="del-card" data-id="${c.id}">Del</button>
+              <button class="mini-btn" data-act="edit-card" data-id="${c.id}" type="button">Edit</button>
+              <button class="mini-btn danger" data-act="del-card" data-id="${c.id}" type="button">Del</button>
             </div>`;
           card.onclick = (e) => { if (!e.target.closest('button')) window.openCardModal(c); };
         } else {
@@ -316,7 +316,7 @@
         card.innerHTML = `
           <div class="lore-card-head">
             <span>🖼️ ${unlocked ? p.title : `Chapter ${p.ch} Poster (Locked)`}</span>
-            <button class="mini-btn" data-admin-only data-act="edit-poster" data-id="${p.id}">Edit</button>
+            <button class="mini-btn" data-admin-only data-act="edit-poster" data-id="${p.id}" type="button">Edit</button>
           </div>
           ${window.renderImgPlaceholder(p.img, unlocked ? 'ADD YOUR IMAGE HERE' : `LOCKED — BEAT CHAPTER ${p.ch}`)}
           <div style="font-size:0.76rem; color:#ffe97d; font-weight:800;">${unlocked ? p.tagline : 'Finish this Chapter to unlock poster!'}</div>
