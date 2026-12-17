@@ -148,40 +148,40 @@
 
   const BASE_L1_SPEED = 112;
   const STAGES = {
-    1: { id: 1, ch: 1, levelNum: 1, shortName: 'First Flight', label: 'LVL 1', title: 'LEVEL 1: FIRST FLIGHT', target: 18, speed: BASE_L1_SPEED, spawnInt: 2.3, duckInt: 1.1, skyTop: '#190b28', skyBot: '#07050c', city: '#1b1130', neon: '#b829ff', pool: ['drone', 'drone', 'arrow', 'rocket', 'firetower'] },
-    2: { id: 2, ch: 1, levelNum: 2, shortName: 'Sunken Dock', label: 'LVL 2', title: 'LEVEL 2: SUNKEN DOCK', target: 22, speed: Math.round(BASE_L1_SPEED * 1.10), spawnInt: 2.0, duckInt: 1.05, skyTop: '#24073d', skyBot: '#080514', city: '#1f0c3a', neon: '#24f0ff', pool: ['arrow', 'arrow', 'drone', 'rocket', 'firetower'] },
-    3: { id: 3, ch: 1, levelNum: 3, shortName: 'Gale Ridge', label: 'LVL 3', title: 'LEVEL 3: GALE RIDGE', target: 26, speed: Math.round(BASE_L1_SPEED * 1.20), spawnInt: 1.85, duckInt: 1.0, skyTop: '#0a1f3d', skyBot: '#050812', city: '#10213b', neon: '#38bdf8', wind: true, pool: ['drone', 'arrow', 'rocket', 'firetower'] },
-    4: { id: 4, ch: 1, levelNum: 4, shortName: 'Hunter Zone', label: 'LVL 4', title: 'LEVEL 4: HUNTER ZONE', target: 30, speed: Math.round(BASE_L1_SPEED * 1.28), spawnInt: 1.7, duckInt: 0.98, skyTop: '#330816', skyBot: '#090308', city: '#260b16', neon: '#ff245b', doubleEnemies: true, pool: ['drone', 'arrow', 'rocket', 'firetower'] },
-    5: { id: 5, ch: 1, levelNum: 5, shortName: 'Kraken Gate', label: 'LVL 5', title: 'LEVEL 5: KRAKEN GATE', target: 34, speed: Math.round(BASE_L1_SPEED * 1.36), spawnInt: 1.55, duckInt: 0.94, skyTop: '#240836', skyBot: '#09050e', city: '#1d0b2b', neon: '#ffd700', doubleEnemies: true, pool: ['drone', 'arrow', 'rocket', 'firetower'] },
-    6: { id: 6, ch: 1, shortName: 'Shadow Kraken', label: 'BOSS 1', title: 'BOSS 1: SHADOW KRAKEN', isBoss: true, bossType: 'kraken', maxHp: 100, speed: 155, duckInt: 1.2, skyTop: '#24052e', skyBot: '#06030d', city: '#1c0726', neon: '#ff249d', cardId: 'kraken_dj', colId: 'kraken_headphones' },
+    1: { id: 1, ch: 1, levelNum: 1, shortName: 'First Flight', label: 'LVL 1', title: 'LEVEL 1: FIRST FLIGHT', target: 5, speed: BASE_L1_SPEED, spawnInt: 1.75, duckInt: 3.1, skyTop: '#190b28', skyBot: '#07050c', city: '#1b1130', neon: '#b829ff', pool: ['drone', 'drone', 'arrow', 'rocket', 'firetower'] },
+    2: { id: 2, ch: 1, levelNum: 2, shortName: 'Sunken Dock', label: 'LVL 2', title: 'LEVEL 2: SUNKEN DOCK', target: 8, speed: Math.round(BASE_L1_SPEED * 1.10), spawnInt: 1.62, duckInt: 2.6, skyTop: '#24073d', skyBot: '#080514', city: '#1f0c3a', neon: '#24f0ff', pool: ['arrow', 'arrow', 'drone', 'rocket', 'firetower'] },
+    3: { id: 3, ch: 1, levelNum: 3, shortName: 'Gale Ridge', label: 'LVL 3', title: 'LEVEL 3: GALE RIDGE', target: 12, speed: Math.round(BASE_L1_SPEED * 1.20), spawnInt: 1.52, duckInt: 2.1, skyTop: '#0a1f3d', skyBot: '#050812', city: '#10213b', neon: '#38bdf8', wind: true, pool: ['drone', 'arrow', 'rocket', 'firetower'] },
+    4: { id: 4, ch: 1, levelNum: 4, shortName: 'Hunter Zone', label: 'LVL 4', title: 'LEVEL 4: HUNTER ZONE', target: 15, speed: Math.round(BASE_L1_SPEED * 1.28), spawnInt: 1.45, duckInt: 1.85, skyTop: '#330816', skyBot: '#090308', city: '#260b16', neon: '#ff245b', doubleEnemies: true, pool: ['drone', 'arrow', 'rocket', 'firetower'] },
+    5: { id: 5, ch: 1, levelNum: 5, shortName: 'Kraken Gate', label: 'LVL 5', title: 'LEVEL 5: KRAKEN GATE', target: 18, speed: Math.round(BASE_L1_SPEED * 1.36), spawnInt: 1.38, duckInt: 1.7, skyTop: '#240836', skyBot: '#09050e', city: '#1d0b2b', neon: '#ffd700', doubleEnemies: true, pool: ['drone', 'arrow', 'rocket', 'firetower'] },
+    6: { id: 6, ch: 1, shortName: 'Shadow Kraken', label: 'BOSS 1', title: 'BOSS 1: SHADOW KRAKEN', isBoss: true, bossType: 'kraken', maxHp: 130, speed: 178, duckInt: 1.25, skyTop: '#24052e', skyBot: '#06030d', city: '#1c0726', neon: '#ff249d', cardId: 'kraken_dj', colId: 'kraken_headphones' },
 
-    7: { id: 7, ch: 2, levelNum: 6, shortName: 'Lava Sky', label: 'LVL 6', title: 'LEVEL 6: LAVA SKY', target: 28, speed: 168, spawnInt: 1.4, duckInt: 0.98, skyTop: '#4a1404', skyBot: '#120301', city: '#2b0c04', neon: '#ff6a00', lavaRain: true, pool: ['lavaball', 'lavaball', 'firetower', 'rocket', 'drone'] },
-    8: { id: 8, ch: 2, levelNum: 7, shortName: 'Frost Gale', label: 'LVL 7', title: 'LEVEL 7: FROST GALE', target: 28, speed: 176, spawnInt: 1.32, duckInt: 0.98, skyTop: '#082c4a', skyBot: '#020b14', city: '#0c2338', neon: '#6be8ff', slippery: true, pool: ['iceshard', 'iceshard', 'drone', 'rocket', 'firetower'] },
-    9: { id: 9, ch: 2, levelNum: 8, shortName: 'Night Hunt', label: 'LVL 8', title: 'LEVEL 8: NIGHT HUNT', target: 30, speed: 185, spawnInt: 1.26, duckInt: 0.94, skyTop: '#050510', skyBot: '#010104', city: '#0b0b18', neon: '#b829ff', darkMode: true, timeTrial: true, pool: ['bat', 'bat', 'arrow', 'drone', 'iceshard'] },
-    10: { id: 10, ch: 2, levelNum: 9, shortName: 'Obsidian Cavern', label: 'LVL 9', title: 'LEVEL 9: OBSIDIAN CAVERN', target: 30, speed: 194, spawnInt: 1.2, duckInt: 0.94, skyTop: '#2b0816', skyBot: '#090205', city: '#1d060f', neon: '#ff6a00', caves: true, timeTrial: true, pool: ['crystal', 'crystal', 'bat', 'lavaball', 'drone'] },
-    11: { id: 11, ch: 2, levelNum: 10, shortName: 'Magma Core', label: 'LVL 10', title: 'LEVEL 10: MAGMA CORE', target: 32, speed: 202, spawnInt: 1.12, duckInt: 0.9, skyTop: '#3d0905', skyBot: '#0b0201', city: '#260604', neon: '#ff8800', doubleEnemies: true, timeTrial: true, pool: ['drone', 'arrow', 'rocket', 'firetower', 'lavaball', 'iceshard', 'bat'] },
-    12: { id: 12, ch: 2, shortName: 'Lava Golem', label: 'BOSS 2', title: 'BOSS 2: LAVA GOLEM', isBoss: true, bossType: 'lavagolem', maxHp: 150, speed: 175, duckInt: 1.15, skyTop: '#3b0c03', skyBot: '#0d0301', city: '#260903', neon: '#ff6a00', cardId: 'goose_queen', colId: 'golden_egg' },
+    7: { id: 7, ch: 2, levelNum: 6, shortName: 'Lava Sky', label: 'LVL 6', title: 'LEVEL 6: LAVA SKY', target: 20, speed: 168, spawnInt: 1.32, duckInt: 1.58, skyTop: '#4a1404', skyBot: '#120301', city: '#2b0c04', neon: '#ff6a00', lavaRain: true, pool: ['lavaball', 'lavaball', 'firetower', 'rocket', 'drone'] },
+    8: { id: 8, ch: 2, levelNum: 7, shortName: 'Frost Gale', label: 'LVL 7', title: 'LEVEL 7: FROST GALE', target: 22, speed: 176, spawnInt: 1.26, duckInt: 1.48, skyTop: '#082c4a', skyBot: '#020b14', city: '#0c2338', neon: '#6be8ff', slippery: true, pool: ['iceshard', 'iceshard', 'drone', 'rocket', 'firetower'] },
+    9: { id: 9, ch: 2, levelNum: 8, shortName: 'Night Hunt', label: 'LVL 8', title: 'LEVEL 8: NIGHT HUNT', target: 24, speed: 185, spawnInt: 1.2, duckInt: 1.4, skyTop: '#050510', skyBot: '#010104', city: '#0b0b18', neon: '#b829ff', darkMode: true, timeTrial: true, pool: ['bat', 'bat', 'arrow', 'drone', 'iceshard'] },
+    10: { id: 10, ch: 2, levelNum: 9, shortName: 'Obsidian Cavern', label: 'LVL 9', title: 'LEVEL 9: OBSIDIAN CAVERN', target: 26, speed: 194, spawnInt: 1.15, duckInt: 1.32, skyTop: '#2b0816', skyBot: '#090205', city: '#1d060f', neon: '#ff6a00', caves: true, timeTrial: true, pool: ['crystal', 'crystal', 'bat', 'lavaball', 'drone'] },
+    11: { id: 11, ch: 2, levelNum: 10, shortName: 'Magma Core', label: 'LVL 10', title: 'LEVEL 10: MAGMA CORE', target: 28, speed: 202, spawnInt: 1.1, duckInt: 1.25, skyTop: '#3d0905', skyBot: '#0b0201', city: '#260604', neon: '#ff8800', doubleEnemies: true, timeTrial: true, pool: ['drone', 'arrow', 'rocket', 'firetower', 'lavaball', 'iceshard', 'bat'] },
+    12: { id: 12, ch: 2, shortName: 'Lava Golem', label: 'BOSS 2', title: 'BOSS 2: LAVA GOLEM', isBoss: true, bossType: 'lavagolem', maxHp: 200, speed: 200, duckInt: 1.05, skyTop: '#3b0c03', skyBot: '#0d0301', city: '#260903', neon: '#ff6a00', cardId: 'goose_queen', colId: 'golden_egg' },
 
-    13: { id: 13, ch: 3, levelNum: 11, shortName: 'Storm Clouds', label: 'LVL 11', title: 'LEVEL 11: STORM CLOUDS', target: 30, speed: 206, spawnInt: 1.12, duckInt: 0.92, skyTop: '#0b182e', skyBot: '#03060f', city: '#101f36', neon: '#38bdf8', lightning: true, timeTrial: true, pool: ['spikecloud', 'spikecloud', 'drone', 'bat', 'iceshard'] },
-    14: { id: 14, ch: 3, levelNum: 12, shortName: 'Volcano Run', label: 'LVL 12', title: 'LEVEL 12: VOLCANO RUN', target: 30, speed: 212, spawnInt: 1.1, duckInt: 0.92, skyTop: '#450a03', skyBot: '#1c0301', city: '#2b0903', neon: '#ff5500', risingLava: true, timeTrial: true, pool: ['lavaball', 'spikecloud', 'firetower', 'rocket', 'drone'] },
-    15: { id: 15, ch: 3, levelNum: 13, shortName: 'Mirror Gales', label: 'LVL 13', title: 'LEVEL 13: MIRROR GALES', target: 30, speed: 216, spawnInt: 1.08, duckInt: 0.9, skyTop: '#29052e', skyBot: '#07020a', city: '#1c0621', neon: '#f43f5e', mirrorMode: true, timeTrial: true, pool: ['spikecloud', 'bat', 'arrow', 'drone', 'iceshard'] },
-    16: { id: 16, ch: 3, levelNum: 14, shortName: 'Tempest Vortex', label: 'LVL 14', title: 'LEVEL 14: TEMPEST VORTEX', target: 30, speed: 222, spawnInt: 1.04, duckInt: 0.9, skyTop: '#0d2629', skyBot: '#030c0e', city: '#0c1f24', neon: '#2dd4bf', tornado: true, timeTrial: true, pool: ['spikecloud', 'drone', 'rocket', 'bat', 'iceshard'] },
-    17: { id: 17, ch: 3, levelNum: 15, shortName: 'Thunder Peak', label: 'LVL 15', title: 'LEVEL 15: THUNDER PEAK', target: 36, speed: 230, spawnInt: 0.96, duckInt: 0.86, skyTop: '#26042e', skyBot: '#05010a', city: '#180521', neon: '#ffd700', doubleEnemies: true, timeTrial: true, pool: ['spikecloud', 'drone', 'arrow', 'rocket', 'firetower', 'lavaball', 'iceshard', 'bat'] },
-    18: { id: 18, ch: 3, shortName: 'Storm Phoenix', label: 'BOSS 3', title: 'BOSS 3: STORM PHOENIX', isBoss: true, bossType: 'phoenix', maxHp: 200, speed: 185, duckInt: 1.15, skyTop: '#1f0429', skyBot: '#070108', city: '#190421', neon: '#ff5500', cardId: 'shadow_phoenix', colId: 'phoenix_feather' },
+    13: { id: 13, ch: 3, levelNum: 11, shortName: 'Storm Clouds', label: 'LVL 11', title: 'LEVEL 11: STORM CLOUDS', target: 30, speed: 206, spawnInt: 1.1, duckInt: 1.18, skyTop: '#0b182e', skyBot: '#03060f', city: '#101f36', neon: '#38bdf8', lightning: true, timeTrial: true, pool: ['spikecloud', 'spikecloud', 'drone', 'bat', 'iceshard'] },
+    14: { id: 14, ch: 3, levelNum: 12, shortName: 'Volcano Run', label: 'LVL 12', title: 'LEVEL 12: VOLCANO RUN', target: 32, speed: 212, spawnInt: 1.08, duckInt: 1.12, skyTop: '#450a03', skyBot: '#1c0301', city: '#2b0903', neon: '#ff5500', risingLava: true, timeTrial: true, pool: ['lavaball', 'spikecloud', 'firetower', 'rocket', 'drone'] },
+    15: { id: 15, ch: 3, levelNum: 13, shortName: 'Mirror Gales', label: 'LVL 13', title: 'LEVEL 13: MIRROR GALES', target: 34, speed: 216, spawnInt: 1.05, duckInt: 1.08, skyTop: '#29052e', skyBot: '#07020a', city: '#1c0621', neon: '#f43f5e', mirrorMode: true, timeTrial: true, pool: ['spikecloud', 'bat', 'arrow', 'drone', 'iceshard'] },
+    16: { id: 16, ch: 3, levelNum: 14, shortName: 'Tempest Vortex', label: 'LVL 14', title: 'LEVEL 14: TEMPEST VORTEX', target: 36, speed: 222, spawnInt: 1.02, duckInt: 1.04, skyTop: '#0d2629', skyBot: '#030c0e', city: '#0c1f24', neon: '#2dd4bf', tornado: true, timeTrial: true, pool: ['spikecloud', 'drone', 'rocket', 'bat', 'iceshard'] },
+    17: { id: 17, ch: 3, levelNum: 15, shortName: 'Thunder Peak', label: 'LVL 15', title: 'LEVEL 15: THUNDER PEAK', target: 38, speed: 230, spawnInt: 0.96, duckInt: 1.0, skyTop: '#26042e', skyBot: '#05010a', city: '#180521', neon: '#ffd700', doubleEnemies: true, timeTrial: true, pool: ['spikecloud', 'drone', 'arrow', 'rocket', 'firetower', 'lavaball', 'iceshard', 'bat'] },
+    18: { id: 18, ch: 3, shortName: 'Storm Phoenix', label: 'BOSS 3', title: 'BOSS 3: STORM PHOENIX', isBoss: true, bossType: 'phoenix', maxHp: 260, speed: 214, duckInt: 0.9, skyTop: '#1f0429', skyBot: '#070108', city: '#190421', neon: '#ff5500', cardId: 'shadow_phoenix', colId: 'phoenix_feather' },
 
-    19: { id: 19, ch: 4, levelNum: 16, shortName: 'Crystal Rift', label: 'LVL 16', title: 'LEVEL 16: CRYSTAL RIFT', target: 34, speed: 232, spawnInt: 1.02, duckInt: 0.88, skyTop: '#200338', skyBot: '#06010f', city: '#150326', neon: '#d946ef', voidSpace: true, timeTrial: true, pool: ['laserwall', 'crystal', 'iceshard', 'bat', 'spikecloud'] },
-    20: { id: 20, ch: 4, levelNum: 17, shortName: 'Neon Skyline', label: 'LVL 17', title: 'LEVEL 17: NEON SKYLINE', target: 34, speed: 240, spawnInt: 0.96, duckInt: 0.88, skyTop: '#12073b', skyBot: '#03020d', city: '#0c1138', neon: '#24f0ff', fastBuildings: true, timeTrial: true, pool: ['laserwall', 'drone', 'arrow', 'rocket', 'firetower'] },
-    21: { id: 21, ch: 4, levelNum: 18, shortName: 'Sunken Prism', label: 'LVL 18', title: 'LEVEL 18: SUNKEN PRISM', target: 34, speed: 210, spawnInt: 1.02, duckInt: 0.9, skyTop: '#033047', skyBot: '#01111c', city: '#022236', neon: '#38bdf8', underwater: true, timeTrial: true, pool: ['laserwall', 'spikecloud', 'iceshard', 'drone', 'bat'] },
-    22: { id: 22, ch: 4, levelNum: 19, shortName: 'Sky Citadel', label: 'LVL 19', title: 'LEVEL 19: SKY CITADEL', target: 34, speed: 245, spawnInt: 0.94, duckInt: 0.86, skyTop: '#33294d', skyBot: '#140f24', city: '#4f3e24', neon: '#ffd700', skyPalace: true, timeTrial: true, pool: ['laserwall', 'firetower', 'rocket', 'drone', 'spikecloud'] },
-    23: { id: 23, ch: 4, levelNum: 20, shortName: 'Prism Nexus', label: 'LVL 20', title: 'LEVEL 20: PRISM NEXUS', target: 36, speed: 254, spawnInt: 0.9, duckInt: 0.84, skyTop: '#1c0224', skyBot: '#040008', city: '#12021a', neon: '#ff245b', finalVoid: true, doubleEnemies: true, timeTrial: true, pool: ['laserwall', 'spikecloud', 'drone', 'arrow', 'rocket', 'firetower', 'lavaball', 'iceshard', 'bat'] },
-    24: { id: 24, ch: 4, shortName: 'Crystal Golem', label: 'BOSS 4', title: 'BOSS 4: CRYSTAL GOLEM', isBoss: true, bossType: 'crystalgolem', maxHp: 250, speed: 195, duckInt: 1.12, skyTop: '#160224', skyBot: '#040008', city: '#11021c', neon: '#a855f7', cardId: 'void_king', colId: 'void_crown' },
+    19: { id: 19, ch: 4, levelNum: 16, shortName: 'Crystal Rift', label: 'LVL 16', title: 'LEVEL 16: CRYSTAL RIFT', target: 40, speed: 232, spawnInt: 1.0, duckInt: 0.96, skyTop: '#200338', skyBot: '#06010f', city: '#150326', neon: '#d946ef', voidSpace: true, timeTrial: true, pool: ['laserwall', 'crystal', 'iceshard', 'bat', 'spikecloud'] },
+    20: { id: 20, ch: 4, levelNum: 17, shortName: 'Neon Skyline', label: 'LVL 17', title: 'LEVEL 17: NEON SKYLINE', target: 42, speed: 240, spawnInt: 0.96, duckInt: 0.92, skyTop: '#12073b', skyBot: '#03020d', city: '#0c1138', neon: '#24f0ff', fastBuildings: true, timeTrial: true, pool: ['laserwall', 'drone', 'arrow', 'rocket', 'firetower'] },
+    21: { id: 21, ch: 4, levelNum: 18, shortName: 'Sunken Prism', label: 'LVL 18', title: 'LEVEL 18: SUNKEN PRISM', target: 44, speed: 210, spawnInt: 1.0, duckInt: 0.88, skyTop: '#033047', skyBot: '#01111c', city: '#022236', neon: '#38bdf8', underwater: true, timeTrial: true, pool: ['laserwall', 'spikecloud', 'iceshard', 'drone', 'bat'] },
+    22: { id: 22, ch: 4, levelNum: 19, shortName: 'Sky Citadel', label: 'LVL 19', title: 'LEVEL 19: SKY CITADEL', target: 46, speed: 245, spawnInt: 0.94, duckInt: 0.85, skyTop: '#33294d', skyBot: '#140f24', city: '#4f3e24', neon: '#ffd700', skyPalace: true, timeTrial: true, pool: ['laserwall', 'firetower', 'rocket', 'drone', 'spikecloud'] },
+    23: { id: 23, ch: 4, levelNum: 20, shortName: 'Prism Nexus', label: 'LVL 20', title: 'LEVEL 20: PRISM NEXUS', target: 48, speed: 254, spawnInt: 0.9, duckInt: 0.82, skyTop: '#1c0224', skyBot: '#040008', city: '#12021a', neon: '#ff245b', finalVoid: true, doubleEnemies: true, timeTrial: true, pool: ['laserwall', 'spikecloud', 'drone', 'arrow', 'rocket', 'firetower', 'lavaball', 'iceshard', 'bat'] },
+    24: { id: 24, ch: 4, shortName: 'Crystal Golem', label: 'BOSS 4', title: 'BOSS 4: CRYSTAL GOLEM', isBoss: true, bossType: 'crystalgolem', maxHp: 330, speed: 225, duckInt: 0.8, skyTop: '#160224', skyBot: '#040008', city: '#11021c', neon: '#a855f7', cardId: 'void_king', colId: 'void_crown' },
 
-    25: { id: 25, ch: 5, levelNum: 21, shortName: 'Chaos Swamp', label: 'LVL 21', title: 'LEVEL 21: CHAOS SWAMP', target: 35, speed: 242, spawnInt: 0.98, duckInt: 0.88, skyTop: '#0a3318', skyBot: '#021206', city: '#072410', neon: '#4ade80', swamp: true, timeTrial: true, pool: ['spikecloud', 'drone', 'bat', 'toilet'] },
-    26: { id: 26, ch: 5, levelNum: 22, shortName: 'Toilet Tower', label: 'LVL 22', title: 'LEVEL 22: TOILET TOWER', target: 35, speed: 248, spawnInt: 0.95, duckInt: 0.88, skyTop: '#12382b', skyBot: '#03120c', city: '#0d291f', neon: '#22c55e', swamp: true, timeTrial: true, pool: ['toilet', 'toilet', 'firetower', 'drone', 'spikecloud'] },
-    27: { id: 27, ch: 5, levelNum: 23, shortName: 'Pizza Sky', label: 'LVL 23', title: 'LEVEL 23: PIZZA SKY', target: 35, speed: 254, spawnInt: 0.92, duckInt: 0.88, skyTop: '#3b2407', skyBot: '#120a02', city: '#291804', neon: '#facc15', pizzaRain: true, timeTrial: true, pool: ['toilet', 'rocket', 'arrow', 'spikecloud', 'bat'] },
-    28: { id: 28, ch: 5, levelNum: 24, shortName: 'Glitch Storm', label: 'LVL 24', title: 'LEVEL 24: GLITCH STORM', target: 35, speed: 260, spawnInt: 0.9, duckInt: 0.86, skyTop: '#0c1f2e', skyBot: '#050212', city: '#160929', neon: '#24f0ff', glitchMode: true, timeTrial: true, pool: ['laserwall', 'toilet', 'drone', 'bat', 'iceshard'] },
-    29: { id: 29, ch: 5, levelNum: 25, shortName: "Wavelord's Keep", label: 'LVL 25', title: "LEVEL 25: WAVELORD'S KEEP", target: 36, speed: 268, spawnInt: 0.88, duckInt: 0.84, skyTop: '#24053b', skyBot: '#06010d', city: '#1a042b', neon: '#ffd700', doubleEnemies: true, timeTrial: true, pool: ['laserwall', 'toilet', 'spikecloud', 'drone', 'rocket', 'firetower', 'bat'] },
-    30: { id: 30, ch: 5, shortName: 'The Meme King', label: 'BOSS 5', title: 'BOSS 5: THE MEME KING', isBoss: true, bossType: 'memeking', maxHp: 300, speed: 200, duckInt: 1.1, skyTop: '#0b3818', skyBot: '#031206', city: '#072410', neon: '#4ade80', cardId: 'meme_king', colId: 'meme_shades' }
+    25: { id: 25, ch: 5, levelNum: 21, shortName: 'Chaos Swamp', label: 'LVL 21', title: 'LEVEL 21: CHAOS SWAMP', target: 50, speed: 242, spawnInt: 0.96, duckInt: 0.78, skyTop: '#0a3318', skyBot: '#021206', city: '#072410', neon: '#4ade80', swamp: true, timeTrial: true, pool: ['spikecloud', 'drone', 'bat', 'toilet'] },
+    26: { id: 26, ch: 5, levelNum: 22, shortName: 'Toilet Tower', label: 'LVL 22', title: 'LEVEL 22: TOILET TOWER', target: 52, speed: 248, spawnInt: 0.94, duckInt: 0.76, skyTop: '#12382b', skyBot: '#03120c', city: '#0d291f', neon: '#22c55e', swamp: true, timeTrial: true, pool: ['toilet', 'toilet', 'firetower', 'drone', 'spikecloud'] },
+    27: { id: 27, ch: 5, levelNum: 23, shortName: 'Pizza Sky', label: 'LVL 23', title: 'LEVEL 23: PIZZA SKY', target: 54, speed: 254, spawnInt: 0.92, duckInt: 0.74, skyTop: '#3b2407', skyBot: '#120a02', city: '#291804', neon: '#facc15', pizzaRain: true, timeTrial: true, pool: ['toilet', 'rocket', 'arrow', 'spikecloud', 'bat'] },
+    28: { id: 28, ch: 5, levelNum: 24, shortName: 'Glitch Storm', label: 'LVL 24', title: 'LEVEL 24: GLITCH STORM', target: 56, speed: 260, spawnInt: 0.9, duckInt: 0.72, skyTop: '#0c1f2e', skyBot: '#050212', city: '#160929', neon: '#24f0ff', glitchMode: true, timeTrial: true, pool: ['laserwall', 'toilet', 'drone', 'bat', 'iceshard'] },
+    29: { id: 29, ch: 5, levelNum: 25, shortName: "Wavelord's Keep", label: 'LVL 25', title: "LEVEL 25: WAVELORD'S KEEP", target: 60, speed: 268, spawnInt: 0.88, duckInt: 0.68, skyTop: '#24053b', skyBot: '#06010d', city: '#1a042b', neon: '#ffd700', doubleEnemies: true, timeTrial: true, pool: ['laserwall', 'toilet', 'spikecloud', 'drone', 'rocket', 'firetower', 'bat'] },
+    30: { id: 30, ch: 5, shortName: 'The Meme King', label: 'BOSS 5', title: 'BOSS 5: THE MEME KING', isBoss: true, bossType: 'memeking', maxHp: 400, speed: 240, duckInt: 0.7, skyTop: '#0b3818', skyBot: '#031206', city: '#072410', neon: '#4ade80', cardId: 'meme_king', colId: 'meme_shades' }
   };
 
   const TOTAL_STAGES = Object.keys(STAGES).length;
@@ -294,6 +294,24 @@
     osc.start(now); osc.stop(now + 0.19);
   }
 
+  function playLightningWarn() {
+    const ac = ensureAudio();
+    if (!ac || isMuted) return;
+    const now = ac.currentTime;
+    const osc = ac.createOscillator(), f = ac.createBiquadFilter(), g = ac.createGain();
+    osc.type = 'sawtooth';
+    osc.frequency.setValueAtTime(480, now);
+    osc.frequency.exponentialRampToValueAtTime(1420, now + 0.34);
+    f.type = 'bandpass';
+    f.frequency.setValueAtTime(1100, now);
+    f.Q.value = 2.6;
+    g.gain.setValueAtTime(0.001, now);
+    g.gain.linearRampToValueAtTime(0.14, now + 0.04);
+    g.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+    osc.connect(f); f.connect(g); g.connect(ac.destination);
+    osc.start(now); osc.stop(now + 0.37);
+  }
+
   function playLevelUp() {
     const ac = ensureAudio();
     if (!ac || isMuted) return;
@@ -392,7 +410,7 @@
 
   let obstacles = [], projectiles = [], ducks = [], pizzas = [], shields = [], lightnings = [], bubbles = [], voidCrystals = [];
   let particles = [], confetti = [], floatTexts = [], stars = [], skylineFar = [], skylineNear = [], clouds = [], windStreaks = [];
-  let obstacleTimer = 1.2, duckTimer = 0.5;
+  let obstacleTimer = 1.2, duckTimer = 0.5, lastDuckY = 0;
 
   const drake = {
     x: 150, y: 250, w: 100, h: 54, vx: 0, vy: 0,
@@ -423,18 +441,20 @@
     lungeWarnTimer: 0, lungeTimer: 0, lunging: false, spinAngle: 0,
     diveState: 'none', diveWarnY: 0, diveTimer: 0, breathWarnTimer: 0, breathGapY: 0,
     tongueWarnTimer: 0, tongueY: 0, tongueActiveTimer: 0,
+    enraged50: false, rageMoveTimer: 4.5,
     reset(type, mHp) {
       this.active = true; this.type = type; this.h = H * 0.30;
       this.baseX = Math.max(W * 0.87, W - 84);
       this.x = this.baseX; this.y = H * 0.50;
       this.hp = mHp; this.maxHp = mHp; this.phase = 1; this.animTime = 0;
-      this.attackTimer = 1.6; this.specialTimer = 4.6; this.minionTimer = 4.8;
+      this.attackTimer = 1.35; this.specialTimer = 3.8; this.minionTimer = 3.9;
       this.burstQueue = 0; this.burstTimer = 0; this.burstSpread = false; this.hitFlash = 0;
       this.statusText = type === 'kraken' ? 'SHADOW KRAKEN' : type === 'lavagolem' ? 'LAVA GOLEM' : type === 'phoenix' ? 'STORM PHOENIX' : type === 'crystalgolem' ? 'CRYSTAL GOLEM' : 'THE MEME KING';
-      this.statusTimer = 2.0; this.moveTargetY = H * 0.50; this.moveTimer = 1.4;
+      this.statusTimer = 2.0; this.moveTargetY = H * 0.50; this.moveTimer = 1.05;
       this.lungeWarnTimer = 0; this.lungeTimer = 0; this.lunging = false; this.spinAngle = 0;
       this.diveState = 'none'; this.diveTimer = 0; this.breathWarnTimer = 0;
       this.tongueWarnTimer = 0; this.tongueActiveTimer = 0;
+      this.enraged50 = false; this.rageMoveTimer = 4.5;
     },
     getPhase() {
       const pct = this.hp / this.maxHp;
@@ -777,7 +797,7 @@
     shieldTimer = 0; shieldSpawnTimer = 8.0;
     obstacles = []; projectiles = []; ducks = []; pizzas = []; shields = []; lightnings = [];
     particles = []; confetti = []; floatTexts = [];
-    obstacleTimer = 1.25; duckTimer = 0.5;
+    obstacleTimer = 0.95; duckTimer = 0.85; lastDuckY = 0;
     windTimer = 2.6; windActive = 0; windForce = 0; lightningTimer = 2.0;
     lavaLevel = cfg.risingLava ? 28 : 0; lavaDir = 1;
     mirrored = false; mirrorCycleTimer = 5.0;
@@ -809,8 +829,8 @@
     drake.dashDirX = dx;
     drake.dashDirY = dy;
     drake.dashTimer = 0.22;
-    drake.dashCooldown = 2.0;
-    drake.invuln = Math.max(drake.invuln, 0.28);
+    drake.dashCooldown = 2.5;
+    drake.invuln = Math.max(drake.invuln, 0.3);
     drake.mouthGlow = 1.0;
     playDash();
     spawnParticles(drake.x, drake.y, '#ff7b00', 18, 220);
@@ -821,10 +841,25 @@
   function spawnSingleEnemy(kind, yOverride = null) {
     const minPlayY = drake.minY();
     const maxPlayY = Math.min(H * 0.80, drake.maxY());
+    const activeLasers = obstacles.filter((o) => o.kind === 'laserwall' && o.baseX + o.w > -40);
+    const activePillars = obstacles.filter((o) => (o.kind === 'firetower' || o.kind === 'crystal') && o.x + o.w > W * 0.15);
+
     if (kind === 'toilet') {
       obstacles.push({ kind: 'toilet', x: W + 50, y: yOverride ?? (minPlayY + Math.random() * Math.max(40, maxPlayY - minPlayY)), w: 42, h: 46, rot: 0, speedMult: 1.05 });
     } else if (kind === 'laserwall') {
-      obstacles.push({ kind: 'laserwall', x: W + 55, baseX: W + 55, w: 18, gapAtTop: Math.random() < 0.5, gapSize: Math.max(132, drake.h * 2.3), oscPhase: Math.random() * Math.PI * 2 });
+      const hasTopPillar = activePillars.some((p) => p.fromTop);
+      const hasBotPillar = activePillars.some((p) => !p.fromTop);
+      if (hasTopPillar && hasBotPillar) {
+        spawnSingleEnemy('drone', yOverride);
+        return;
+      }
+      const gapAtTop = hasTopPillar ? false : (hasBotPillar ? true : Math.random() < 0.5);
+      const minPlayableGap = Math.max(114, drake.h * 2.1);
+      const neededGap = gapAtTop
+        ? Math.max(132, drake.minY() + minPlayableGap)
+        : Math.max(132, (H - drake.maxY()) + minPlayableGap);
+      const gapSize = Math.min(H - 92, Math.max(132, drake.h * 2.3, neededGap));
+      obstacles.push({ kind: 'laserwall', x: W + 55, baseX: W + 55, w: 18, gapAtTop, gapSize, oscPhase: Math.random() * Math.PI * 2 });
     } else if (kind === 'drone') {
       obstacles.push({ kind: 'drone', x: W + 45, y: yOverride ?? (minPlayY + Math.random() * Math.max(40, maxPlayY - minPlayY)), r: 21, speedMult: 1.05, rotorPhase: 0 });
     } else if (kind === 'arrow') {
@@ -832,10 +867,27 @@
     } else if (kind === 'rocket') {
       obstacles.push({ kind: 'rocket', x: W + 55, y: yOverride ?? (minPlayY + Math.random() * Math.max(40, maxPlayY - minPlayY)), w: 62, h: 24, speedMult: 1.18 });
     } else if (kind === 'firetower') {
-      const fromTop = Math.random() < 0.45;
+      const hasTopGapLaser = activeLasers.some((l) => l.gapAtTop);
+      const hasBotGapLaser = activeLasers.some((l) => !l.gapAtTop);
+      if (hasTopGapLaser && hasBotGapLaser) {
+        spawnSingleEnemy('drone', yOverride);
+        return;
+      }
+      const fromTop = hasTopGapLaser ? false : (hasBotGapLaser ? true : Math.random() < 0.45);
       const minGap = Math.max(156, drake.h * 2.7);
-      const maxTowerH = Math.max(70, Math.min(H * 0.35, H - minGap - 75));
-      const towerH = Math.max(72, Math.min(maxTowerH, 92 + Math.random() * 76));
+      let maxTowerH = Math.max(70, Math.min(H * 0.35, H - minGap - 75));
+      if (hasTopGapLaser) {
+        const maxGap = Math.max(...activeLasers.filter((l) => l.gapAtTop).map((l) => l.gapSize));
+        maxTowerH = Math.min(maxTowerH, Math.max(0, H - maxGap - 16));
+      } else if (hasBotGapLaser) {
+        const maxGap = Math.max(...activeLasers.filter((l) => !l.gapAtTop).map((l) => l.gapSize));
+        maxTowerH = Math.min(maxTowerH, Math.max(0, H - maxGap - 16));
+      }
+      if (maxTowerH < 56) {
+        spawnSingleEnemy('drone', yOverride);
+        return;
+      }
+      const towerH = Math.max(56, Math.min(maxTowerH, 92 + Math.random() * 76));
       obstacles.push({ kind: 'firetower', x: W + 65, y: fromTop ? 0 : H - towerH, w: 58, h: towerH, fromTop, fireTimer: 1.25 });
     } else if (kind === 'lavaball') {
       obstacles.push({ kind: 'lavaball', x: W * (0.55 + Math.random() * 0.42), y: -25, vx: -scrollSpeed * 0.85, vy: 140, r: 20 });
@@ -846,6 +898,27 @@
       const by = minPlayY + Math.random() * Math.max(40, maxPlayY - minPlayY);
       obstacles.push({ kind: 'bat', x: W + 45, baseY: by, y: by, r: 19, phase: Math.random() * Math.PI * 2, amp: Math.min(76, (maxPlayY - minPlayY) * 0.28), speedMult: 1.08 });
     } else if (kind === 'crystal') {
+      if (activeLasers.length > 0) {
+        const hasTopGapLaser = activeLasers.some((l) => l.gapAtTop);
+        const hasBotGapLaser = activeLasers.some((l) => !l.gapAtTop);
+        if (hasTopGapLaser && hasBotGapLaser) {
+          spawnSingleEnemy('iceshard', yOverride);
+          return;
+        }
+        const maxGap = Math.max(...activeLasers.map((l) => l.gapSize));
+        const maxSpireH = Math.min(H * 0.36, H - maxGap - 16);
+        if (maxSpireH < 52) {
+          spawnSingleEnemy('iceshard', yOverride);
+          return;
+        }
+        const spireH = Math.max(52, Math.min(maxSpireH, 70 + Math.random() * Math.max(20, maxSpireH - 70)));
+        if (hasTopGapLaser) {
+          obstacles.push({ kind: 'crystal', x: W + 60, y: H - spireH, w: 50, h: spireH, fromTop: false });
+        } else {
+          obstacles.push({ kind: 'crystal', x: W + 60, y: 0, w: 50, h: spireH, fromTop: true });
+        }
+        return;
+      }
       const minGap = Math.max(drake.h * 2.3, 130);
       const avail = H - minGap - 70;
       const topH = Math.max(55, Math.min(avail - 55, 65 + Math.random() * Math.max(40, avail - 90)));
@@ -883,25 +956,55 @@
 
   function spawnDuckLine() {
     const cfg = STAGES[currentStage] || STAGES[1];
-    const minPlayY = drake.minY() + 14;
-    const maxPlayY = Math.min(H * 0.78, (cfg.risingLava ? H - lavaLevel - 45 : drake.maxY()));
-    const safeMaxY = Math.max(minPlayY + 40, maxPlayY);
-    const midY = minPlayY + (0.18 + Math.random() * 0.64) * Math.max(40, safeMaxY - minPlayY);
+    const minPlayY = drake.minY() + 18;
+    const maxPlayY = Math.min(H * 0.78, (cfg.risingLava ? H - lavaLevel - 45 : drake.maxY() - 14));
+    const safeMaxY = Math.max(minPlayY + 48, maxPlayY);
+    const spanY = safeMaxY - minPlayY;
+    const minLaneSep = Math.max(52, spanY * 0.28);
+
+    const pickSpreadY = () => {
+      let bestY = minPlayY + (0.12 + Math.random() * 0.76) * spanY;
+      for (let attempt = 0; attempt < 6; attempt++) {
+        const cand = minPlayY + (0.10 + Math.random() * 0.80) * spanY;
+        if (!lastDuckY || Math.abs(cand - lastDuckY) >= minLaneSep) {
+          bestY = cand;
+          break;
+        }
+      }
+      return bestY;
+    };
+
     if (cfg.isBoss) {
-      const startX = W * (0.48 + Math.random() * 0.20);
-      for (let i = 0; i < 3; i++) {
-        const dx = Math.max(W * 0.30, Math.min(W * 0.70, startX - i * (W * 0.06)));
-        const dy = Math.max(minPlayY, Math.min(safeMaxY, midY + (i - 1) * 28));
-        if (!isPointBlockedByObstacle(dx, dy)) ducks.push({ x: dx, baseY: dy, y: dy, r: 17, phase: i * 0.6, shades: i === 1, bossDrift: true });
+      if (ducks.length >= 3) return;
+      for (let attempt = 0; attempt < 6; attempt++) {
+        const dx = W * (0.34 + Math.random() * 0.36);
+        const dy = pickSpreadY();
+        const tooClose = ducks.some((d) => Math.hypot(dx - d.x, dy - d.baseY) < 125);
+        if (!tooClose && !isPointBlockedByObstacle(dx, dy)) {
+          lastDuckY = dy;
+          ducks.push({ x: dx, baseY: dy, y: dy, r: 17, phase: Math.random() * Math.PI * 2, shades: Math.random() < 0.45, bossDrift: true });
+          return;
+        }
       }
       return;
     }
-    const count = currentStage === 1 ? (4 + Math.floor(Math.random() * 2)) : (3 + Math.floor(Math.random() * 3));
-    const arcDir = Math.random() < 0.5 ? -1 : 1;
-    for (let i = 0; i < count; i++) {
-      const dx = W + 50 + i * 44;
-      const dy = Math.max(minPlayY, Math.min(safeMaxY, midY + Math.sin((i / (count - 1)) * Math.PI) * 34 * arcDir));
-      if (!isPointBlockedByObstacle(dx, dy)) ducks.push({ x: dx, baseY: dy, y: dy, r: 17, phase: i * 0.5, shades: i % 2 === 0 });
+
+    const minHorizGap = Math.max(150, scrollSpeed * 0.70);
+    let dx = W + 52;
+    for (const d of ducks) {
+      if (Math.abs(dx - d.x) < minHorizGap) dx = Math.max(dx, d.x + minHorizGap);
+    }
+    dx = Math.min(dx, W + 240);
+
+    let dy = pickSpreadY();
+    if (isPointBlockedByObstacle(dx, dy)) {
+      const altY = dy > (minPlayY + safeMaxY) * 0.5 ? minPlayY + spanY * 0.18 : safeMaxY - spanY * 0.18;
+      if (!isPointBlockedByObstacle(dx, altY)) dy = altY;
+    }
+    if (!isPointBlockedByObstacle(dx, dy)) {
+      lastDuckY = dy;
+      ducks.push({ x: dx, baseY: dy, y: dy, r: 17, phase: Math.random() * Math.PI * 2, shades: Math.random() < 0.35 });
+      if (obstacleTimer > 0.75) obstacleTimer = 0.55;
     }
   }
 
@@ -1293,13 +1396,32 @@
 
   function updateBoss(dt) {
     if (!boss.active) return;
+    const cfg = STAGES[currentStage] || STAGES[6];
+    const baseSpeedMult = Math.max(1.0, (cfg.speed || 175) / 165);
+    const memeBoost = boss.type === 'memeking' ? 1.22 : 1.0;
+
+    if (!boss.enraged50 && boss.hp <= boss.maxHp * 0.5) {
+      boss.enraged50 = true;
+      boss.rageMoveTimer = 0.25;
+      boss.statusTimer = 2.4;
+      boss.statusText = '⚡ 50% ENRAGE!';
+      shakeTime = 0.28; shakePower = 7;
+      spawnParticles(boss.x, boss.y, '#ff245b', 22, 230);
+      spawnFloatText(boss.x - 10, boss.y - boss.h * 0.65, '🔥 50% ENRAGED!', '#ff245b');
+      playHit();
+    }
+
+    const rageBoost = boss.enraged50 ? 1.22 : 1.0;
+    const bossMoveMult = baseSpeedMult * memeBoost * rageBoost;
+    const cdMult = boss.enraged50 ? 0.86 : 1.0;
+
     boss.animTime += dt;
     if (boss.hitFlash > 0) boss.hitFlash = Math.max(0, boss.hitFlash - dt);
     if (boss.statusTimer > 0) boss.statusTimer = Math.max(0, boss.statusTimer - dt);
     const prevPhase = boss.phase;
     boss.phase = boss.getPhase();
     if (boss.phase !== prevPhase) {
-      boss.statusTimer = 2.4;
+      boss.statusTimer = 2.2;
       boss.statusText = boss.phase === 2 ? 'GETTING HYPE!' : boss.phase === 3 ? 'RAGE MODE!!' : 'FINAL MELTDOWN!';
       spawnFloatText(boss.x, boss.y - boss.h * 0.65, boss.statusText, '#ffd700');
       updateHUD();
@@ -1307,56 +1429,94 @@
 
     const minBossY = Math.max(H * 0.24, drake.minY() + boss.h * 0.22);
     const maxBossY = Math.min(H * 0.76, H * 0.85 - boss.h * 0.22);
-    const minBossX = W * 0.80;
+    const minBossX = W * 0.78;
 
     if (boss.phase === 1) {
       boss.x = boss.baseX;
-      boss.y = H * 0.50 + Math.sin(boss.animTime * 1.8) * 14;
+      boss.y = H * 0.50 + Math.sin(boss.animTime * 2.25 * bossMoveMult) * 20;
       boss.spinAngle = 0;
     } else if (boss.phase === 2) {
       boss.x = boss.baseX;
-      boss.y = H * 0.50 + Math.sin(boss.animTime * 2.9) * (H * 0.20);
-      boss.spinAngle = Math.sin(boss.animTime * 3) * 0.08;
+      boss.y = H * 0.50 + Math.sin(boss.animTime * 3.55 * bossMoveMult) * (H * 0.22);
+      boss.spinAngle = Math.sin(boss.animTime * 3.8) * 0.09;
     } else if (boss.phase === 3) {
       boss.moveTimer -= dt;
       if (boss.moveTimer <= 0 && !boss.lunging && boss.lungeWarnTimer <= 0) {
         boss.moveTargetY = minBossY + Math.random() * Math.max(40, maxBossY - minBossY);
-        boss.moveTimer = 0.85 + Math.random() * 0.6;
-        if (Math.random() < 0.55) boss.lungeWarnTimer = 0.5;
+        boss.moveTimer = (0.62 + Math.random() * 0.42) / rageBoost;
+        if (Math.random() < 0.62) boss.lungeWarnTimer = 0.34 / memeBoost;
         else { shakeTime = 0.14; shakePower = 4; }
       }
-      boss.y += (boss.moveTargetY - boss.y) * Math.min(1, dt * 8);
+      boss.y += (boss.moveTargetY - boss.y) * Math.min(1, dt * 11 * bossMoveMult);
       if (boss.lungeWarnTimer > 0) {
         boss.lungeWarnTimer -= dt;
-        if (boss.lungeWarnTimer <= 0) { boss.lunging = true; boss.lungeTimer = 0.42; shakeTime = 0.2; shakePower = 6; }
+        if (boss.lungeWarnTimer <= 0) { boss.lunging = true; boss.lungeTimer = 0.30; shakeTime = 0.2; shakePower = 6; }
       } else if (boss.lunging) {
         boss.lungeTimer -= dt;
-        const lx = Math.max(minBossX + 12, boss.baseX - W * 0.08);
-        boss.x += ((boss.lungeTimer > 0.21 ? lx : boss.baseX) - boss.x) * Math.min(1, dt * 15);
+        const lx = Math.max(minBossX + 8, boss.baseX - W * 0.11);
+        boss.x += ((boss.lungeTimer > 0.15 ? lx : boss.baseX) - boss.x) * Math.min(1, dt * 21 * rageBoost);
         if (boss.lungeTimer <= 0) { boss.lunging = false; boss.x = boss.baseX; }
       } else {
-        boss.x += (boss.baseX - boss.x) * Math.min(1, dt * 10);
+        boss.x += (boss.baseX - boss.x) * Math.min(1, dt * 13 * memeBoost);
       }
-      boss.spinAngle = Math.sin(boss.animTime * 7) * 0.14;
+      boss.spinAngle = Math.sin(boss.animTime * 8) * 0.15;
     } else {
       boss.moveTimer -= dt;
       if (boss.moveTimer <= 0) {
         boss.y = minBossY + Math.random() * Math.max(40, maxBossY - minBossY);
-        boss.x = Math.max(minBossX + 10, boss.baseX - Math.random() * (W * 0.06));
-        boss.moveTimer = 0.52;
+        boss.x = Math.max(minBossX + 8, boss.baseX - Math.random() * (W * 0.08));
+        boss.moveTimer = 0.36 / rageBoost;
         shakeTime = 0.12; shakePower = 3.5;
         spawnParticles(boss.x, boss.y, '#ffd700', 8, 130);
       }
-      boss.spinAngle = Math.sin(boss.animTime * 11) * 0.22;
+      boss.spinAngle = Math.sin(boss.animTime * 12) * 0.24;
     }
 
     boss.x = Math.max(minBossX, Math.min(W - 36, boss.x));
     boss.y = Math.max(minBossY, Math.min(maxBossY, boss.y));
 
+    if (boss.enraged50) {
+      boss.rageMoveTimer -= dt;
+      if (boss.rageMoveTimer <= 0) {
+        boss.rageMoveTimer = boss.type === 'memeking' ? 4.2 : 5.0;
+        if (boss.type === 'kraken') {
+          boss.statusText = '⚡ ABYSS CROSSFIRE!';
+          boss.statusTimer = 1.2;
+          for (let k = -1; k <= 1; k++) {
+            const ang = Math.atan2(drake.y - boss.y, drake.x - boss.x) + k * 0.22;
+            projectiles.push({ kind: 'note', x: boss.x - 42, y: boss.y, vx: Math.cos(ang) * 320, vy: Math.sin(ang) * 320, r: 13 });
+          }
+        } else if (boss.type === 'lavagolem') {
+          boss.statusText = '🌋 MAGMA VOLLEY!';
+          boss.statusTimer = 1.2;
+          projectiles.push({ kind: 'egg', x: boss.x - 36, y: boss.y - 12, vx: -255, vy: 65, r: 16, life: 4.5 });
+          projectiles.push({ kind: 'egg', x: boss.x - 36, y: boss.y + 22, vx: -215, vy: 115, r: 16, life: 4.5 });
+        } else if (boss.type === 'phoenix') {
+          boss.statusText = '🔥 SKY INFERNO!';
+          boss.statusTimer = 1.2;
+          for (let f = 0; f < 4; f++) {
+            projectiles.push({ kind: 'firefeather', x: W * (0.18 + f * 0.18), y: -20, vx: -55, vy: 185, r: 12 });
+          }
+        } else if (boss.type === 'crystalgolem') {
+          boss.statusText = '💎 PRISM CROSSCUT!';
+          boss.statusTimer = 1.2;
+          for (let s = -1; s <= 1; s += 2) {
+            const ang = Math.atan2(drake.y - boss.y, drake.x - boss.x) + s * 0.18;
+            obstacles.push({ kind: 'iceshard', x: boss.x - 36, y: boss.y, vx: Math.cos(ang) * 280, vy: Math.sin(ang) * 240, r: 19, rot: 0 });
+          }
+        } else {
+          boss.statusText = '🐸 MEME OVERDRIVE!';
+          boss.statusTimer = 1.2;
+          projectiles.push({ kind: 'memebomb', x: boss.x - 40, y: Math.max(drake.minY() + 26, Math.min(H * 0.78, drake.y)), vx: -245, vy: 0, r: 23 });
+          obstacles.push({ kind: 'toilet', x: boss.x - 36, y: drake.minY() + 36, w: 40, h: 44, rot: 0, speedMult: 1.38 });
+        }
+      }
+    }
+
     if (boss.type === 'memeking') {
       if (boss.tongueWarnTimer > 0) {
         boss.tongueWarnTimer -= dt;
-        if (boss.tongueWarnTimer <= 0) boss.tongueActiveTimer = 0.42;
+        if (boss.tongueWarnTimer <= 0) boss.tongueActiveTimer = 0.38;
       } else if (boss.tongueActiveTimer > 0) {
         boss.tongueActiveTimer -= dt;
         const hb = getDrakeHitbox();
@@ -1368,7 +1528,7 @@
       boss.diveTimer -= dt;
       if (boss.diveState === 'warn' && boss.diveTimer <= 0) {
         boss.diveState = 'none';
-        projectiles.push({ kind: 'divephoenix', x: boss.x - 30, y: boss.diveWarnY, vx: -480, vy: 0, r: 22 });
+        projectiles.push({ kind: 'divephoenix', x: boss.x - 30, y: boss.diveWarnY, vx: -550, vy: 0, r: 22 });
       }
     }
 
@@ -1378,8 +1538,8 @@
         const gapH = Math.max(138, drake.h * 2.45);
         const topH = Math.max(0, boss.breathGapY - gapH / 2);
         const botY = boss.breathGapY + gapH / 2;
-        if (topH > 20) projectiles.push({ kind: 'voidbreath', x: boss.x - 40, y: topH / 2, vx: -380, w: 46, h: topH });
-        if (botY < H - 20) projectiles.push({ kind: 'voidbreath', x: boss.x - 40, y: botY + (H - botY) / 2, vx: -380, w: 46, h: H - botY });
+        if (topH > 20) projectiles.push({ kind: 'voidbreath', x: boss.x - 40, y: topH / 2, vx: -420, w: 46, h: topH });
+        if (botY < H - 20) projectiles.push({ kind: 'voidbreath', x: boss.x - 40, y: botY + (H - botY) / 2, vx: -420, w: 46, h: H - botY });
       }
     }
 
@@ -1387,12 +1547,13 @@
       boss.burstTimer -= dt;
       if (boss.burstTimer <= 0) {
         boss.burstQueue -= 1;
-        boss.burstTimer = boss.phase >= 3 ? 0.16 : 0.24;
+        boss.burstTimer = boss.phase >= 3 ? 0.12 : 0.18;
+        const shotSpd = 305 * rageBoost;
         const ang = Math.atan2(drake.y - boss.y, drake.x - boss.x) + (boss.burstSpread ? ((boss.burstQueue - 2) * 0.13) : 0);
         projectiles.push({
           kind: boss.type === 'kraken' ? 'note' : 'feather',
           x: boss.x - 42, y: boss.y,
-          vx: Math.cos(ang) * 260, vy: Math.sin(ang) * 260,
+          vx: Math.cos(ang) * shotSpd, vy: Math.sin(ang) * shotSpd,
           r: boss.type === 'kraken' ? 13 : 10, rot: ang
         });
       }
@@ -1402,66 +1563,66 @@
     if (boss.attackTimer <= 0) {
       if (boss.type === 'kraken') {
         boss.statusText = 'SONIC DROP!';
-        boss.statusTimer = 1.25;
+        boss.statusTimer = 1.1;
         boss.burstQueue = boss.phase === 1 ? 1 : boss.phase === 2 ? 3 : 4;
         boss.burstSpread = boss.phase >= 3;
         boss.burstTimer = 0.01;
-        boss.attackTimer = boss.phase === 1 ? 2.1 : boss.phase === 2 ? 1.6 : 1.4;
+        boss.attackTimer = (boss.phase === 1 ? 1.8 : boss.phase === 2 ? 1.38 : 1.2) * cdMult;
       } else if (boss.type === 'lavagolem') {
         boss.statusText = Math.random() < 0.5 ? 'MAGMA BOULDER!' : 'EMBER BURST!';
-        boss.statusTimer = 1.2;
-        if (Math.random() < 0.5) projectiles.push({ kind: 'egg', x: boss.x - 36, y: boss.y + 18, vx: -210, vy: 80, r: 16, life: 4.5 });
+        boss.statusTimer = 1.1;
+        if (Math.random() < 0.5) projectiles.push({ kind: 'egg', x: boss.x - 36, y: boss.y + 18, vx: -245, vy: 80, r: 16, life: 4.5 });
         else { boss.burstQueue = boss.phase === 1 ? 2 : 4; boss.burstSpread = boss.phase >= 2; boss.burstTimer = 0.01; }
-        boss.attackTimer = boss.phase === 1 ? 2.0 : 1.45;
+        boss.attackTimer = (boss.phase === 1 ? 1.72 : 1.25) * cdMult;
       } else if (boss.type === 'phoenix') {
         if (Math.random() < 0.45 && boss.diveState === 'none') {
           boss.statusText = 'STORM DIVE!';
-          boss.statusTimer = 1.1;
-          boss.diveState = 'warn'; boss.diveTimer = 0.6;
+          boss.statusTimer = 1.0;
+          boss.diveState = 'warn'; boss.diveTimer = 0.44;
           boss.diveWarnY = Math.max(drake.minY() + 20, Math.min(H * 0.80, drake.y));
-          boss.attackTimer = 2.2;
+          boss.attackTimer = 1.88 * cdMult;
         } else {
           boss.statusText = 'FIRE FEATHER RAIN!';
-          boss.statusTimer = 1.1;
+          boss.statusTimer = 1.0;
           const drops = boss.phase === 1 ? 3 : 5;
           for (let f = 0; f < drops; f++) {
-            projectiles.push({ kind: 'firefeather', x: W * (0.14 + (f / drops) * 0.62), y: -20 - f * 24, vx: -25, vy: 135 + boss.phase * 15, r: 12 });
+            projectiles.push({ kind: 'firefeather', x: W * (0.14 + (f / drops) * 0.62), y: -20 - f * 24, vx: -28, vy: 155 + boss.phase * 18, r: 12 });
           }
-          boss.attackTimer = 1.8;
+          boss.attackTimer = 1.55 * cdMult;
         }
       } else if (boss.type === 'crystalgolem') {
         if (Math.random() < 0.42 && boss.breathWarnTimer <= 0) {
           boss.statusText = 'PRISM BEAM!';
-          boss.statusTimer = 1.1;
-          boss.breathWarnTimer = 0.6;
+          boss.statusTimer = 1.0;
+          boss.breathWarnTimer = 0.44;
           boss.breathGapY = H * (0.28 + Math.random() * 0.44);
-          boss.attackTimer = 2.3;
+          boss.attackTimer = 1.95 * cdMult;
         } else {
           boss.statusText = 'SHARD SWEEP!';
-          boss.statusTimer = 1.0;
+          boss.statusTimer = 0.95;
           const swipeH = Math.min(110, H * 0.20);
-          projectiles.push({ kind: 'tailswipe', x: boss.x - 44, y: Math.max(drake.minY() + swipeH * 0.5, Math.min(H * 0.80 - swipeH * 0.5, drake.y)), vx: -285, w: 38, h: swipeH });
-          boss.attackTimer = 1.65;
+          projectiles.push({ kind: 'tailswipe', x: boss.x - 44, y: Math.max(drake.minY() + swipeH * 0.5, Math.min(H * 0.80 - swipeH * 0.5, drake.y)), vx: -335, w: 38, h: swipeH });
+          boss.attackTimer = 1.42 * cdMult;
         }
       } else {
         const r = Math.random();
         if (r < 0.40) {
           boss.statusText = 'CHAOS BOMB!';
-          boss.statusTimer = 1.2;
-          projectiles.push({ kind: 'memebomb', x: boss.x - 40, y: Math.max(drake.minY() + 30, Math.min(H * 0.78, drake.y)), vx: -155, vy: 0, r: 24 });
-          boss.attackTimer = 1.9;
+          boss.statusTimer = 1.0;
+          projectiles.push({ kind: 'memebomb', x: boss.x - 40, y: Math.max(drake.minY() + 30, Math.min(H * 0.78, drake.y)), vx: -220, vy: 0, r: 24 });
+          boss.attackTimer = 1.58 * cdMult;
         } else if (r < 0.75 && boss.tongueWarnTimer <= 0 && boss.tongueActiveTimer <= 0) {
           boss.statusText = 'FROG WHIP!';
-          boss.statusTimer = 1.2;
+          boss.statusTimer = 1.0;
           boss.tongueY = Math.max(drake.minY() + 20, Math.min(H * 0.80, drake.y));
-          boss.tongueWarnTimer = 0.55;
-          boss.attackTimer = 2.1;
+          boss.tongueWarnTimer = 0.42;
+          boss.attackTimer = 1.75 * cdMult;
         } else {
           boss.statusText = 'HAHAHA! SWAMP RUSH!';
-          boss.statusTimer = 1.6;
+          boss.statusTimer = 1.4;
           laughRushTimer = 5.0;
           shakeTime = 0.4; shakePower = 6;
-          boss.attackTimer = 2.5;
+          boss.attackTimer = 2.05 * cdMult;
         }
       }
     }
@@ -1473,20 +1634,20 @@
           const gapH = Math.max(138, drake.h * 2.5);
           const gapCenter = H * (0.28 + Math.random() * 0.44);
           const topH = Math.max(0, gapCenter - gapH / 2), botY = gapCenter + gapH / 2;
-          if (topH > 20) projectiles.push({ kind: 'flamewall', x: boss.x - 45, y: topH / 2, vx: -215, w: 30, h: topH });
-          if (botY < H - 20) projectiles.push({ kind: 'flamewall', x: boss.x - 45, y: botY + (H - botY) / 2, vx: -215, w: 30, h: H - botY });
-          boss.specialTimer = 4.5;
+          if (topH > 20) projectiles.push({ kind: 'flamewall', x: boss.x - 45, y: topH / 2, vx: -245, w: 30, h: topH });
+          if (botY < H - 20) projectiles.push({ kind: 'flamewall', x: boss.x - 45, y: botY + (H - botY) / 2, vx: -245, w: 30, h: H - botY });
+          boss.specialTimer = 3.85 * cdMult;
         } else if (boss.type === 'crystalgolem') {
           for (let b = 0; b < 2; b++) {
             const by = drake.minY() + 30 + Math.random() * Math.max(40, H * 0.72 - drake.minY());
-            obstacles.push({ kind: 'iceshard', x: boss.x - 36, y: by, vx: -scrollSpeed * 1.15, vy: b === 0 ? 110 : -110, r: 19, rot: 0 });
+            obstacles.push({ kind: 'iceshard', x: boss.x - 36, y: by, vx: -scrollSpeed * 1.25, vy: b === 0 ? 125 : -125, r: 19, rot: 0 });
           }
-          boss.specialTimer = 4.2;
+          boss.specialTimer = 3.6 * cdMult;
         } else {
           const waveH = Math.min(100, H * 0.18);
           const safeCenter = Math.max(drake.minY() + waveH, Math.min(H * 0.80 - waveH, boss.y));
-          projectiles.push({ kind: boss.type === 'kraken' ? 'basswave' : 'screamwave', x: boss.x - 48, y: safeCenter, vx: -235, w: 32, h: waveH });
-          boss.specialTimer = 4.8;
+          projectiles.push({ kind: boss.type === 'kraken' ? 'basswave' : 'screamwave', x: boss.x - 48, y: safeCenter, vx: -275, w: 32, h: waveH });
+          boss.specialTimer = 4.1 * cdMult;
         }
       }
     }
@@ -1504,10 +1665,10 @@
             baseY: minPlayY + Math.random() * Math.max(40, maxPlayY - minPlayY),
             y: minPlayY + Math.random() * Math.max(40, maxPlayY - minPlayY),
             w: 40, h: 44, r: 19, rot: 0, phase: 0, amp: 55,
-            speedMult: laughRushTimer > 0 ? 1.35 : 1.0, rotorPhase: 0
+            speedMult: laughRushTimer > 0 ? 1.48 : 1.15, rotorPhase: 0
           });
         }
-        boss.minionTimer = laughRushTimer > 0 ? 1.15 : 4.4;
+        boss.minionTimer = laughRushTimer > 0 ? 0.98 : 3.7;
       }
     }
   }
@@ -1587,7 +1748,8 @@
       lightningTimer -= dt;
       if (lightningTimer <= 0) {
         lightningTimer = 2.2 + Math.random() * 1.1;
-        lightnings.push({ x: W * (0.22 + Math.random() * 0.65), warnTime: 0.52, strikeTime: 0.28 });
+        lightnings.push({ x: W * (0.22 + Math.random() * 0.65), warnTime: 0.4, maxWarnTime: 0.4, strikeTime: 0.28 });
+        playLightningWarn();
       }
     }
     if (cfg.risingLava) {
@@ -1743,7 +1905,7 @@
     duckTimer -= dt;
     if (duckTimer <= 0) {
       spawnDuckLine();
-      duckTimer = cfg.duckInt + Math.random() * 0.45;
+      duckTimer = cfg.duckInt + Math.random() * 0.28;
     }
 
     const hb = getDrakeHitbox();
@@ -1752,7 +1914,7 @@
       if (lt.warnTime > 0) lt.warnTime -= dt;
       else {
         lt.strikeTime -= dt;
-        if (Math.abs(drake.x - lt.x) < hb.rx + 14) hitDrake();
+        if (Math.abs(drake.x - lt.x) < hb.rx * 0.72 + 6) hitDrake();
         if (lt.strikeTime <= 0) lightnings.splice(i, 1);
       }
     }
@@ -2561,14 +2723,33 @@
     for (const lt of lightnings) {
       ctx.save();
       if (lt.warnTime > 0) {
-        ctx.fillStyle = `rgba(56, 189, 248, ${0.15 + 0.25 * Math.sin(lt.warnTime * 30)})`;
-        ctx.fillRect(lt.x - 16, 0, 32, H);
-        ctx.fillStyle = '#fde047'; ctx.font = '900 22px sans-serif'; ctx.textAlign = 'center';
+        const totalWarn = lt.maxWarnTime || 0.4;
+        const progress = 1 - Math.max(0, Math.min(1, lt.warnTime / totalWarn));
+        const pulse = 0.55 + 0.45 * Math.sin(progress * Math.PI * 6);
+        const beamGrad = ctx.createLinearGradient(lt.x - 20, 0, lt.x + 20, 0);
+        beamGrad.addColorStop(0, 'rgba(56, 189, 248, 0)');
+        beamGrad.addColorStop(0.5, `rgba(56, 189, 248, ${(0.22 + 0.34 * progress) * pulse})`);
+        beamGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+        ctx.fillStyle = beamGrad;
+        ctx.fillRect(lt.x - 20, 0, 40, H);
+        ctx.strokeStyle = `rgba(253, 224, 71, ${0.35 + 0.55 * progress})`;
+        ctx.lineWidth = 1.5 + progress * 2;
+        ctx.setLineDash([10, 8]);
+        ctx.beginPath();
+        ctx.moveTo(lt.x, 0);
+        ctx.lineTo(lt.x, H);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.shadowColor = '#38bdf8';
+        ctx.shadowBlur = 14 + progress * 12;
+        ctx.fillStyle = '#fde047';
+        ctx.font = '900 22px sans-serif';
+        ctx.textAlign = 'center';
         ctx.fillText('⚡', lt.x, H * 0.18);
       } else {
-        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 8; ctx.shadowColor = '#38bdf8'; ctx.shadowBlur = 22;
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 7; ctx.shadowColor = '#38bdf8'; ctx.shadowBlur = 22;
         ctx.beginPath(); ctx.moveTo(lt.x, 0);
-        for (let y = 40; y < H; y += 50) ctx.lineTo(lt.x + (Math.random() - 0.5) * 26, y);
+        for (let y = 40; y < H; y += 50) ctx.lineTo(lt.x + (Math.random() - 0.5) * 20, y);
         ctx.lineTo(lt.x, H); ctx.stroke();
       }
       ctx.restore();
